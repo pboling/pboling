@@ -32,6 +32,13 @@ sponsors:
     description: sponsors me · via GitHub Sponsors
     badge: local
     kind: financial
+  - name: Microsoft
+    target_href: https://opensource.microsoft.com
+    logo: assets/sponsors/microsoft.svg
+    since: "2026-03-01"
+    description: Azure compute resources & Copilot Max
+    badge: local
+    kind: compute
   - name: Sonar (Tidelift)
     target_href: https://www.sonarsource.com
     logo: assets/sponsors/sonar.png
