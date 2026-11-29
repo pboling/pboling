@@ -20,15 +20,20 @@ def _load(n, default):
 posts, releases, first_release = _load("posts.json", []), _load("releases.json", []), _load("first_release.json", {})
 trending = _load("trending.json", {"days": 365, "repos": []})
 stars_cache = _load("stars.json", {})
-def _sponsors():
-    f = ROOT/"data"/"sponsors.yml"
-    items = yaml.safe_load(f.read_text()) if f.exists() else []
-    return [x for x in items if not x.get("until") or datetime.date.fromisoformat(str(x["until"])) >= datetime.date.today()]
-sponsors = _sponsors()
-def sponsor_uri(name):
-    f = ROOT/"assets"/"sponsors"/name
-    mime = {"svg": "image/svg+xml", "png": "image/png", "jpg": "image/jpeg"}.get(f.suffix.lstrip("."), "image/png")
-    return f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode() if f.exists() else None
+def _parse_until(val):
+    s = str(val).strip()
+    if len(s) == 4 and s.isdigit(): return datetime.date(int(s), 12, 31)
+    if len(s) == 7 and s[4] == "-":
+        y, m = int(s[:4]), int(s[5:7])
+        return (datetime.date(y + (m // 12), (m % 12) + 1, 1) - datetime.timedelta(days=1))
+    return datetime.date.fromisoformat(s)
+def _sponsors_config():
+    f = ROOT/".kettle"/"sponsors.yml"
+    raw = yaml.safe_load(f.read_text()) if f.exists() else {}
+    raw = raw if isinstance(raw, dict) else {}
+    active = lambda xs: [x for x in (xs or []) if not x.get("until") or _parse_until(x["until"]) >= datetime.date.today()]
+    return active(raw.get("sponsors")), active(raw.get("minor_sponsors"))
+sponsors, minor_sponsors = _sponsors_config()
 import base64
 TODAY = datetime.date.today()
 def owner_of(p):
@@ -178,6 +183,9 @@ README_ITEMS = []
 def readme_row(*items):
     """items: (src, alt, width_pct, href|None). Composed into HTML at the end so phone variants can be detected."""
     README_ITEMS.append(items)
+def readme_raw(html):
+    """Raw HTML/comment block emitted verbatim into README_ROWS (e.g. kettle-sponsors slots)."""
+    README_ITEMS.append(html)
 def img_html(src, alt, pct, href):
     desktop = f'<img src="./assets/profile/{src}.svg" width="{pct}%" align="top" alt="{esc(alt)}">'
     if (OUT/"phone"/f"{src}.svg").exists():
@@ -693,43 +701,28 @@ svg("contributors/foot", 0, edges(yf, yf+34, color=PURPLE, bottom=True) +
     "Contributor tallies are separate from author / maintainer tallies", vb=(0, yf, W, 34))
 readme_row(("contributors/foot", "Contributor project tallies are separate from author / maintainer tallies", 100, None))
 
-# ---- sponsors (data/sponsors.yml): logos for sponsors who are already public, text names for minor donors
-SPN = [x for x in sponsors if x["tier"] in ("personal", "project")]
-MINOR = [x for x in sponsors if x["tier"] == "minor"]
-def sponsor_tile_body(sp, x, y, w, h):
-    uri = sponsor_uri(sp.get("logo", ""))
-    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{PANEL}" stroke="{EDGE}"/>'
-    if uri:
-        o += (f'<rect x="{x+12}" y="{y+12}" width="{w*0.36:.0f}" height="{h-24}" rx="8" fill="#fff"/>'
-              f'<image href="{uri}" x="{x+20}" y="{y+18}" width="{w*0.36-16:.0f}" height="{h-36}" preserveAspectRatio="xMidYMid meet"/>')
-    tx = x + 12 + w*0.36 + 16
-    o += f'<text x="{tx:.0f}" y="{y+30}" class="s" font-size="15" font-weight="700">{esc(sp["name"])}</text>'
-    lines = textwrap.wrap(sp.get("scope") or "", 34)[:2]
-    sub = sp.get("via") and f"via {sp['via']}" or (sp.get("since") and f"since {str(sp['since'])[:7]}") or ""
-    lines += [sub] if sub else []
-    for k, ln in enumerate(lines[:3]):
-        o += f'<text x="{tx:.0f}" y="{y+45+k*12}" font-size="10" class="m">{esc(ln)}</text>'
-    return o
-if sponsors:
-    svg("sponsors/head", 0, head_bar("sponsors · thank you", 40), "Sponsors: thank you", vb=(0, 0, W, 40))
+# ---- sponsors (.kettle/sponsors.yml): public sponsor cards are rendered & injected by kettle-sponsors;
+#      this script renders the section header bar and minor-donor thank-you bar (desktop + phone).
+def _preserved_sponsors_slot():
+    """Keep any kettle-sponsors:cards slot already populated in README.md so running render.py
+    alone (without kettle-sponsors) never blanks out rendered sponsor cards."""
+    default = "<!-- kettle-sponsors:cards:start -->\n<!-- kettle-sponsors:cards:end -->"
+    readme = ROOT/"README.md"
+    if not readme.exists(): return default
+    text = readme.read_text()
+    s_tok, e_tok = "<!-- kettle-sponsors:cards:start -->", "<!-- kettle-sponsors:cards:end -->"
+    i, j = text.find(s_tok), text.find(e_tok)
+    return text[i:j + len(e_tok)] if i != -1 and j > i else default
+
+if sponsors or minor_sponsors:
+    svg("sponsors/head", 0, edges(0, 36, top=True, bottom=True) + '<text x="16" y="22" font-size="11" class="m" letter-spacing="2">SPONSORS · THANK YOU</text>', "Sponsors: thank you", vb=(0, 0, W, 36))
     readme_row(("sponsors/head", "Sponsors: thank you", 100, None))
-    SH = 92
-    for r in range((len(SPN)+1)//2):
-        items = []
-        for col in range(2):
-            i = r*2 + col
-            if i >= len(SPN): break
-            sp = SPN[i]; y = 6
-            body = sponsor_tile_body(sp, col*W/2 + (16 if col == 0 else 6), y, W/2 - 22 if col == 0 else W/2 - 22, SH-12) + edges(0, SH, col*W/2, (col+1)*W/2)
-            name = f"sponsors/{i+1:02d}"
-            alt = f'{sp["name"]}: {sp.get("scope", "")}' + (f' (via {sp["via"]})' if sp.get("via") else "")
-            svg(name, 0, body, alt, vb=(col*W/2, 0, W/2, SH))
-            items.append((name, alt, 50, sp["url"]))
-        readme_row(*items)
-    if MINOR:
-        txt = " · ".join(f'{m["name"]}' for m in MINOR)
-        via = ", ".join(sorted({m["via"] for m in MINOR if m.get("via")}))
-        body = (edges(0, 40, bottom=True) + f'<text x="16" y="25" font-size="11" class="m">Also thank you: <tspan style="fill:{PAPER}">{esc(txt)}</tspan>  ({esc(via)})</text>')
+    if sponsors:
+        readme_raw(_preserved_sponsors_slot())
+    if minor_sponsors:
+        txt = " · ".join(f'{m["name"]}' for m in minor_sponsors)
+        via = ", ".join(sorted({m["via"] for m in minor_sponsors if m.get("via")}))
+        body = (edges(0, 40, top=True, bottom=True) + f'<text x="16" y="25" font-size="11" class="m">Also thank you: <tspan style="fill:{PAPER}">{esc(txt)}</tspan>  ({esc(via)})</text>')
         svg("sponsors/minor", 0, body, "Also thank you: " + txt, vb=(0, 0, W, 40))
         readme_row(("sponsors/minor", "Also thank you: " + txt, 100, None))
 
@@ -935,6 +928,14 @@ _h = _ly + 40
 psvg("city", PHW, _h, pedges(PHW, _h, top=True, bottom=True)
      + f'<text x="12" y="21" font-size="10" class="m" letter-spacing="1.5">CONTRIBUTION CITY</text>'
      + f'<g transform="translate(1 24) scale({_k:.4f})">{_scene}</g>' + _t, city_alt)
+if sponsors or minor_sponsors:
+    psvg("sponsors/head", PHW, 34, pedges(PHW, 34, top=True, bottom=True) + f'<text x="12" y="21" font-size="10" class="m" letter-spacing="1.5">SPONSORS · THANK YOU</text>', "Sponsors: thank you")
+    if minor_sponsors:
+        txt = " · ".join(f'{m["name"]}' for m in minor_sponsors)
+        via = ", ".join(sorted({m["via"] for m in minor_sponsors if m.get("via")}))
+        psvg("sponsors/minor", PHW, 42, pedges(PHW, 42, top=True, bottom=True)
+             + f'<text x="12" y="17" font-size="9" class="m">Also thank you: <tspan style="fill:{PAPER}">{esc(txt)}</tspan></text>'
+             + f'<text x="12" y="32" font-size="8.5" class="m">({esc(via)})</text>', "Also thank you: " + txt)
 psvg("footer", PHW, 52, pedges(PHW, 52, top=True, bottom=True) + f'<text x="12" y="30" font-size="10" class="m">$ open <tspan style="fill:{TEAL}">galtzo.com</tspan> · <tspan style="fill:{VIOLET}">sponsors/pboling</tspan></text>', "galtzo.com and sponsors link")
 
 # ---- sponsor banner: full-time on FLOSS + call to action (wording drafted from the old README; see #14)
@@ -956,7 +957,7 @@ banner_rows = [img_html("banner/banner", BANNER_TEXT[0] + " " + BANNER_TEXT[1], 
                "".join(img_html(f"banner/link-{i+1}", f"{k.title()}: {sub}", 25 if True else 50, url) for i, (k, sub, url, col) in enumerate(BANNER_LINKS))]
 _top = [img_html(n, a, 100, None) for n, a in HEAD_ROWS]
 top = "\n".join([_top[0]] + banner_rows + _top[1:])
-README_ROWS = ["".join(img_html(*it) for it in row) for row in README_ITEMS]
+README_ROWS = [row if isinstance(row, str) else "".join(img_html(*it) for it in row) for row in README_ITEMS]
 (ROOT/"README.md").write_text(f"""<!-- Generated by tools/profile/render.py (see tools/profile/). Edit that, not this file or the SVGs. -->
 <p align="center">
 {top}
