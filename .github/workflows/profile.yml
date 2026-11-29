@@ -15,9 +15,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: ruby/setup-ruby@v1
+      - uses: appraisal-rb/setup-ruby-flash@b04c0c9f2e443c909968abc828a0b53e77567cf9 # v2.15
         with:
           ruby-version: "4.0"
+          bundler: none
       - run: pip install pyyaml
       - run: gem install kettle-sponsors --no-document
       - run: python3 tools/profile/sync_data.py
