@@ -1,0 +1,65 @@
+# Canonical sponsor configuration for kettle-sponsors and tools/profile/render.py.
+# Public sponsors (with logos & links) render responsive animated badges via kettle-sponsors.
+# Minor donors (named in text only; no logo opt-in) render in the profile thank-you bar.
+theme:
+  # Palette: sm-urb-design "sm" brand on dark paper (matches tools/profile/render.py)
+  background: "#14211f"
+  border: "#25403c"
+  text: "#f4efe4"
+  muted: "#8fa6a1"
+  description: "#c9d7d4"
+  logo_background: "#ffffff"
+  accents:
+    financial: "#4fc3b3"
+    compute: "#a58bf5"
+    time: "#e8b04a"
+    services: "#4fc3b3"
+  label_color: "#25403c"
+  color: "#1e7a6d"
+  card_width: 412
+  card_height: 78
+  phone_width: 386
+  animate: always
+
+readme:
+  local_dir: assets/sponsors/badges
+  shields_anchor: "#sponsors"
+
+sponsors:
+  - name: HealthSherpa
+    target_href: https://healthsherpa.com
+    logo: assets/sponsors/healthsherpa.png
+    description: sponsors me · via GitHub Sponsors
+    badge: local
+    kind: financial
+  - name: Sonar (Tidelift)
+    target_href: https://www.sonarsource.com
+    logo: assets/sponsors/sonar.png
+    description: pays for oauth, oauth2, snaky_hash, version_gem · via Tidelift
+    badge: local
+    kind: financial
+  - name: SerpApi
+    target_href: https://serpapi.com
+    logo: assets/sponsors/serpapi.svg
+    description: ruby-oauth org
+    since: "2026-08"
+    badge: local
+    kind: financial
+  - name: Alpha-Omega
+    target_href: https://alpha-omega.dev
+    logo: assets/sponsors/alpha-omega.svg
+    description: ruby-oauth/oauth2
+    since: "2025-08"
+    until: "2027-12-31"
+    badge: local
+    kind: financial
+
+minor_sponsors:
+  - name: makeplans
+    via: GitHub Sponsors
+  - name: Square
+    via: thanks.dev
+  - name: Block
+    via: thanks.dev
+  - name: Sentry
+    via: thanks.dev
