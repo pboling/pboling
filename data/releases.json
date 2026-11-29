@@ -1,5 +1,29 @@
 [
  {
+  "name": "kettle-drift",
+  "version": "1.0.21",
+  "date": "2026-11-29",
+  "at": "2026-11-29T16:26:14.861Z",
+  "url": "https://rubygems.org/gems/kettle-drift/versions/1.0.21",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.56",
+  "date": "2026-11-29",
+  "at": "2026-11-29T10:50:31.918Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.56",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-changelog",
+  "version": "1.0.23",
+  "date": "2026-11-29",
+  "at": "2026-11-29T10:23:11.255Z",
+  "url": "https://rubygems.org/gems/kettle-changelog/versions/1.0.23",
+  "registry": "rubygems"
+ },
+ {
   "name": "kettle-dev",
   "version": "3.1.35",
   "date": "2026-11-29",
@@ -45,14 +69,6 @@
   "date": "2026-11-28",
   "at": "2026-11-28T08:30:17.933Z",
   "url": "https://rubygems.org/gems/kettle-changelog/versions/1.0.22",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-family",
-  "version": "1.3.53",
-  "date": "2026-11-28",
-  "at": "2026-11-28T06:06:15.786Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.53",
   "registry": "rubygems"
  },
  {
@@ -221,22 +237,6 @@
   "date": "2026-11-26",
   "at": "2026-11-26T19:38:51.260Z",
   "url": "https://rubygems.org/gems/prism-merge/versions/7.1.20",
-  "registry": "rubygems"
- },
- {
-  "name": "parslet-toml-merge",
-  "version": "7.1.20",
-  "date": "2026-11-26",
-  "at": "2026-11-26T19:33:50.214Z",
-  "url": "https://rubygems.org/gems/parslet-toml-merge/versions/7.1.20",
-  "registry": "rubygems"
- },
- {
-  "name": "zip-merge",
-  "version": "7.1.20",
-  "date": "2026-11-26",
-  "at": "2026-11-26T19:33:47.818Z",
-  "url": "https://rubygems.org/gems/zip-merge/versions/7.1.20",
   "registry": "rubygems"
  }
 ]
