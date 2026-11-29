@@ -15,17 +15,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0"
       - run: pip install pyyaml
+      - run: gem install kettle-sponsors --no-document
       - run: python3 tools/profile/sync_data.py
       - run: python3 tools/profile/fetch.py pboling
       - run: python3 tools/profile/feeds.py
       - run: python3 tools/profile/logos.py
       - run: python3 tools/profile/stars.py
       - run: python3 tools/profile/render.py
+      - run: kettle-sponsors
+      - run: kettle-sponsors readme
       - run: |
           # Automated commits are authored by the machine user autobolt so they never count as pboling's own.
           git config user.name "autobolt"; git config user.email "32689569+autobolt@users.noreply.github.com"
-          git add -A data assets/profile assets/logos assets/langs README.md
+          git add -A data assets/profile assets/logos assets/langs assets/sponsors/badges README.md
           git diff --staged --quiet && exit 0
           git commit -m "chore: refresh profile"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
