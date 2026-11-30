@@ -1,13 +1,13 @@
 {
  "days": 365,
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "repos": [
   {
    "repo": "resque/resque",
    "name": "resque",
    "owner": "resque",
    "gain": 58,
-   "gain30": 2,
+   "gain30": 1,
    "total": 9468
   },
   {
