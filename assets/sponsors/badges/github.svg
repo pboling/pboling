@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="78" viewBox="0 0 412 78" role="img" aria-label="GitHub, Compute, since 2026-12, Copilot Max">
+  <defs><filter id="nglow" x="-35%" y="-60%" width="170%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="a"/><feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <style>.ks-ecg-pulse{stroke-dasharray:34 150;stroke-dashoffset:184;opacity:0;transition:opacity .35s ease-out}
+.ks-ecg-dot{opacity:0;transition:opacity .35s ease-out}
+svg .ks-ecg-pulse{opacity:1;animation:ks-ecg 3.6s linear infinite}
+svg .ks-ecg-dot{opacity:1;animation:ks-dot 3.6s ease-in-out infinite}
+@keyframes ks-ecg{0%{stroke-dashoffset:184}100%{stroke-dashoffset:0}}
+@keyframes ks-dot{0%,100%{opacity:.25;r:1.5}45%{opacity:1;r:2.6}}
+@media (prefers-reduced-motion:reduce){.ks-ecg-pulse,.ks-ecg-dot{animation:none!important;opacity:0}}</style>
+  <rect x=".5" y=".5" width="411" height="77" rx="6" fill="#14211f" stroke="#25403c"/>
+  <g>
+  <path d="M320 45 L336 45 L342 40 L347 51 L354 25 L361 57 L367 41 L373 45 L404 45" fill="none" stroke="#a58bf5" stroke-width="1.2" opacity="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="ks-ecg-pulse" d="M320 45 L336 45 L342 40 L347 51 L354 25 L361 57 L367 41 L373 45 L404 45" fill="none" stroke="#a58bf5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" filter="url(#nglow)"/>
+  <circle class="ks-ecg-dot" cx="354" cy="25" r="2" fill="#a58bf5" filter="url(#nglow)"/>
+</g>
+  <rect x="11" y="17" width="44" height="44" rx="7" fill="#ffffff"/>
+  <image x="15" y="21" width="36" height="36" href="data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViPC90aXRsZT48cGF0aCBkPSJNMTIgLjI5N2MtNi42MyAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDMgMy40MzggOS44IDguMjA1IDExLjM4NS42LjExMy44Mi0uMjU4LjgyLS41NzcgMC0uMjg1LS4wMS0xLjA0LS4wMTUtMi4wNC0zLjMzOC43MjQtNC4wNDItMS42MS00LjA0Mi0xLjYxQzQuNDIyIDE4LjA3IDMuNjMzIDE3LjcgMy42MzMgMTcuN2MtMS4wODctLjc0NC4wODQtLjcyOS4wODQtLjcyOSAxLjIwNS4wODQgMS44MzggMS4yMzYgMS44MzggMS4yMzYgMS4wNyAxLjgzNSAyLjgwOSAxLjMwNSAzLjQ5NS45OTguMTA4LS43NzYuNDE3LTEuMzA1Ljc2LTEuNjA1LTIuNjY1LS4zLTUuNDY2LTEuMzMyLTUuNDY2LTUuOTMgMC0xLjMxLjQ2NS0yLjM4IDEuMjM1LTMuMjItLjEzNS0uMzAzLS41NC0xLjUyMy4xMDUtMy4xNzYgMCAwIDEuMDA1LS4zMjIgMy4zIDEuMjMuOTYtLjI2NyAxLjk4LS4zOTkgMy0uNDA1IDEuMDIuMDA2IDIuMDQuMTM4IDMgLjQwNSAyLjI4LTEuNTUyIDMuMjg1LTEuMjMgMy4yODUtMS4yMy42NDUgMS42NTMuMjQgMi44NzMuMTIgMy4xNzYuNzY1Ljg0IDEuMjMgMS45MSAxLjIzIDMuMjIgMCA0LjYxLTIuODA1IDUuNjI1LTUuNDc1IDUuOTIuNDIuMzYuODEgMS4wOTYuODEgMi4yMiAwIDEuNjA2LS4wMTUgMi44OTYtLjAxNSAzLjI4NiAwIC4zMTUuMjEuNjkuODI1LjU3QzIwLjU2NSAyMi4wOTIgMjQgMTcuNTkyIDI0IDEyLjI5N2MwLTYuNjI3LTUuMzczLTEyLTEyLTEyIi8+PC9zdmc+" preserveAspectRatio="xMidYMid meet"/>
+  <text x="66" y="28" font-family="system-ui,-apple-system,&#39;Segoe UI&#39;,Roboto,sans-serif" font-size="14" font-weight="700" fill="#f4efe4">GitHub</text>
+  <g transform="translate(66,33.5)"><rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#a58bf5" stroke-width="1.15"/><path d="M4.5 1v2M7.5 1v2M4.5 9v2M7.5 9v2M1 4.5h2M1 7.5h2M9 4.5h2M9 7.5h2" stroke="#a58bf5" stroke-width="1.15" stroke-linecap="round"/></g>
+  <text x="82" y="43" font-family="system-ui,-apple-system,&#39;Segoe UI&#39;,Roboto,sans-serif" font-size="10.5" fill="#8fa6a1">Compute · since 2026-12</text>
+  <text x="66" y="59" font-family="system-ui,-apple-system,&#39;Segoe UI&#39;,Roboto,sans-serif" font-size="10.5" fill="#c9d7d4">Copilot Max</text>
+</svg>

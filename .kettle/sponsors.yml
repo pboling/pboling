@@ -36,12 +36,20 @@ sponsors:
     target_href: https://opensource.microsoft.com
     logo: assets/sponsors/microsoft.svg
     since: "2026-03-01"
-    description: Azure compute resources & Copilot Max
+    description: Azure compute resources
+    badge: local
+    kind: compute
+  - name: GitHub
+    target_href: https://github.com
+    logo: assets/sponsors/github.svg
+    since: "2026-12-01"
+    description: Copilot Max
     badge: local
     kind: compute
   - name: Sonar (Tidelift)
     target_href: https://www.sonarsource.com
     logo: assets/sponsors/sonar.png
+    until: "2026-12-31"
     description: pays for oauth, oauth2, snaky_hash, version_gem · via Tidelift
     badge: local
     kind: financial
