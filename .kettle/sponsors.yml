@@ -29,7 +29,7 @@ sponsors:
   - name: HealthSherpa
     target_href: https://healthsherpa.com
     logo: assets/sponsors/healthsherpa.png
-    description: sponsors me · via GitHub Sponsors
+    description: GitHub Sponsors => @pboling (maintainer)
     badge: local
     kind: financial
   - name: Microsoft
