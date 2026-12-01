@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "repos": [
   {
    "repo": "resque/resque",
@@ -14,7 +14,7 @@
    "repo": "ruby-oauth/oauth2",
    "name": "oauth2",
    "owner": "ruby-oauth",
-   "gain": 38,
+   "gain": 37,
    "gain30": 0,
    "total": 2181
   },
