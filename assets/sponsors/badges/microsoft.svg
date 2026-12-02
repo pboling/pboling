@@ -2,8 +2,8 @@
   <defs><filter id="nglow" x="-35%" y="-60%" width="170%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="a"/><feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
   <style>.ks-ecg-pulse{stroke-dasharray:34 150;stroke-dashoffset:184;opacity:0;transition:opacity .35s ease-out}
 .ks-ecg-dot{opacity:0;transition:opacity .35s ease-out}
-svg .ks-ecg-pulse{opacity:1;animation:ks-ecg 3.6s linear infinite}
-svg .ks-ecg-dot{opacity:1;animation:ks-dot 3.6s ease-in-out infinite}
+svg .ks-ecg-pulse{opacity:1;animation:ks-ecg 1.8s linear infinite}
+svg .ks-ecg-dot{opacity:1;animation:ks-dot 1.8s ease-in-out infinite}
 @keyframes ks-ecg{0%{stroke-dashoffset:184}100%{stroke-dashoffset:0}}
 @keyframes ks-dot{0%,100%{opacity:.25;r:1.5}45%{opacity:1;r:2.6}}
 @media (prefers-reduced-motion:reduce){.ks-ecg-pulse,.ks-ecg-dot{animation:none!important;opacity:0}}</style>
