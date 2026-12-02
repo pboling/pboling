@@ -45,7 +45,7 @@ sponsors:
     since: "2026-12-01"
     description: Copilot Max
     badge: local
-    kind: compute
+    kind: services
   - name: Sonar (Tidelift)
     target_href: https://www.sonarsource.com
     logo: assets/sponsors/sonar.png
