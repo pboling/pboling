@@ -1,5 +1,117 @@
 [
  {
+  "name": "appraisal2-rubocop",
+  "version": "1.0.6",
+  "date": "2026-12-04",
+  "at": "2026-12-04T20:45:36.842Z",
+  "url": "https://rubygems.org/gems/appraisal2-rubocop/versions/1.0.6",
+  "registry": "rubygems"
+ },
+ {
+  "name": "appraisal2",
+  "version": "3.2.7",
+  "date": "2026-12-04",
+  "at": "2026-12-04T20:15:37.192Z",
+  "url": "https://rubygems.org/gems/appraisal2/versions/3.2.7",
+  "registry": "rubygems"
+ },
+ {
+  "name": "gem_mine",
+  "version": "0.1.10",
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:56:58.598Z",
+  "url": "https://rubygems.org/gems/gem_mine/versions/0.1.10",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.64",
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:25:37.560Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.64",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-changelog",
+  "version": "1.0.26",
+  "date": "2026-12-04",
+  "at": "2026-12-04T19:16:08.193Z",
+  "url": "https://rubygems.org/gems/kettle-changelog/versions/1.0.26",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.63",
+  "date": "2026-12-04",
+  "at": "2026-12-04T18:39:46.751Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.63",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-deps-floor",
+  "version": "0.1.5",
+  "date": "2026-12-04",
+  "at": "2026-12-04T17:04:43.702Z",
+  "url": "https://rubygems.org/gems/kettle-deps-floor/versions/0.1.5",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-changelog",
+  "version": "1.0.25",
+  "date": "2026-12-04",
+  "at": "2026-12-04T16:56:53.718Z",
+  "url": "https://rubygems.org/gems/kettle-changelog/versions/1.0.25",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-soup-cover",
+  "version": "3.0.19",
+  "date": "2026-12-04",
+  "at": "2026-12-04T16:51:29.911Z",
+  "url": "https://rubygems.org/gems/kettle-soup-cover/versions/3.0.19",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-drift",
+  "version": "1.0.22",
+  "date": "2026-12-04",
+  "at": "2026-12-04T14:21:56.383Z",
+  "url": "https://rubygems.org/gems/kettle-drift/versions/1.0.22",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.62",
+  "date": "2026-12-04",
+  "at": "2026-12-04T14:01:41.143Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.62",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-dev",
+  "version": "3.1.41",
+  "date": "2026-12-04",
+  "at": "2026-12-04T13:55:46.648Z",
+  "url": "https://rubygems.org/gems/kettle-dev/versions/3.1.41",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-test",
+  "version": "2.0.32",
+  "date": "2026-12-04",
+  "at": "2026-12-04T11:32:12.678Z",
+  "url": "https://rubygems.org/gems/kettle-test/versions/2.0.32",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-gha-pins",
+  "version": "0.3.23",
+  "date": "2026-12-04",
+  "at": "2026-12-04T11:25:46.095Z",
+  "url": "https://rubygems.org/gems/kettle-gha-pins/versions/0.3.23",
+  "registry": "rubygems"
+ },
+ {
   "name": "kettle-rb",
   "version": "0.1.24",
   "date": "2026-12-04",
@@ -64,27 +176,11 @@
   "registry": "rubygems"
  },
  {
-  "name": "kettle-family",
-  "version": "1.3.61",
-  "date": "2026-12-04",
-  "at": "2026-12-04T00:20:47.891Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.61",
-  "registry": "rubygems"
- },
- {
   "name": "token-resolver",
   "version": "2.0.19",
   "date": "2026-12-04",
   "at": "2026-12-04T00:04:01.557Z",
   "url": "https://rubygems.org/gems/token-resolver/versions/2.0.19",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-family",
-  "version": "1.3.60",
-  "date": "2026-12-03",
-  "at": "2026-12-03T23:02:11.723Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.60",
   "registry": "rubygems"
  },
  {
@@ -141,102 +237,6 @@
   "date": "2026-12-03",
   "at": "2026-12-03T16:31:12.721Z",
   "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/1.29.0",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "1.29.0",
-  "date": "2026-12-03",
-  "at": "2026-12-03T16:31:10.715Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/1.29.0",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-changelog",
-  "version": "1.0.24",
-  "date": "2026-12-03",
-  "at": "2026-12-03T14:20:37.372Z",
-  "url": "https://rubygems.org/gems/kettle-changelog/versions/1.0.24",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-family",
-  "version": "1.3.59",
-  "date": "2026-12-03",
-  "at": "2026-12-03T13:53:36.142Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.59",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-dev",
-  "version": "3.1.38",
-  "date": "2026-12-03",
-  "at": "2026-12-03T13:26:04.581Z",
-  "url": "https://rubygems.org/gems/kettle-dev/versions/3.1.38",
-  "registry": "rubygems"
- },
- {
-  "name": "nomono",
-  "version": "1.1.20",
-  "date": "2026-12-02",
-  "at": "2026-12-02T23:39:30.580Z",
-  "url": "https://rubygems.org/gems/nomono/versions/1.1.20",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr-toml",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T19:47:07.224Z",
-  "url": "https://rubygems.org/gems/ast-crispr-toml/versions/7.1.22",
-  "registry": "rubygems"
- },
- {
-  "name": "smorg-rb",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T19:00:57.912Z",
-  "url": "https://rubygems.org/gems/smorg-rb/versions/7.1.22",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-jem",
-  "version": "7.1.45",
-  "date": "2026-12-01",
-  "at": "2026-12-01T18:49:41.117Z",
-  "url": "https://rubygems.org/gems/kettle-jem/versions/7.1.45",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-merge-git",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T05:36:02.343Z",
-  "url": "https://rubygems.org/gems/ast-merge-git/versions/7.1.22",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr-ruby-prism",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T05:28:44.787Z",
-  "url": "https://rubygems.org/gems/ast-crispr-ruby-prism/versions/7.1.22",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr-markdown-markly",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T05:28:34.564Z",
-  "url": "https://rubygems.org/gems/ast-crispr-markdown-markly/versions/7.1.22",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr-yaml-psych",
-  "version": "7.1.22",
-  "date": "2026-12-01",
-  "at": "2026-12-01T05:15:20.513Z",
-  "url": "https://rubygems.org/gems/ast-crispr-yaml-psych/versions/7.1.22",
   "registry": "rubygems"
  }
 ]
