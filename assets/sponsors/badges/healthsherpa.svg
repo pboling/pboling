@@ -13,9 +13,9 @@
   <stop offset="100%" stop-color="#8c6200"/>
 </linearGradient></defs>
   <style>.ks-drop{opacity:0;transform:translateY(-28px)}
-svg .ks-d1{animation:ks-fall 2.6s cubic-bezier(.32,0,.67,.95) infinite}
-svg .ks-d2{animation:ks-fall 2.6s cubic-bezier(.32,0,.67,.95) .85s infinite}
-svg .ks-d3{animation:ks-fall 2.6s cubic-bezier(.32,0,.67,.95) 1.7s infinite}
+svg .ks-d1{animation:ks-fall 5.2s cubic-bezier(.32,0,.67,.95) infinite}
+svg .ks-d2{animation:ks-fall 5.2s cubic-bezier(.32,0,.67,.95) 1.7s infinite}
+svg .ks-d3{animation:ks-fall 5.2s cubic-bezier(.32,0,.67,.95) 3.4s infinite}
 @keyframes ks-fall{0%{opacity:0;transform:translateY(-26px)}14%{opacity:1}58%{opacity:1;transform:translateY(0)}74%{opacity:1;transform:translateY(-2px)}86%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){.ks-drop{animation:none!important;opacity:0}}</style>
   <rect x=".5" y=".5" width="411" height="77" rx="6" fill="#14211f" stroke="#25403c"/>

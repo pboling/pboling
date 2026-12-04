@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "repos": [
   {
    "repo": "resque/resque",
@@ -27,14 +27,6 @@
    "total": 61
   },
   {
-   "repo": "structuredmerge/structuredmerge-ruby",
-   "name": "structuredmerge-ruby",
-   "owner": "structuredmerge",
-   "gain": 19,
-   "gain30": 0,
-   "total": 19
-  },
-  {
    "repo": "dynamoid/dynamoid",
    "name": "dynamoid",
    "owner": "Dynamoid",
@@ -49,6 +41,14 @@
    "gain": 17,
    "gain30": 0,
    "total": 17
+  },
+  {
+   "repo": "structuredmerge/structuredmerge-ruby",
+   "name": "structuredmerge-ruby",
+   "owner": "structuredmerge",
+   "gain": 16,
+   "gain30": 0,
+   "total": 19
   },
   {
    "repo": "ruby-oauth/auth-sanitizer",

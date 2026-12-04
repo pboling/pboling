@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="412" height="78" viewBox="0 0 412 78" role="img" aria-label="GitHub, Services, since 2026-12, Copilot Max">
   <defs><filter id="nglow" x="-35%" y="-60%" width="170%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="a"/><feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
   <style>.ks-gear1,.ks-gear2{transform-box:fill-box;transform-origin:center}
-svg .ks-gear1{animation:ks-cw 6s linear infinite}
-svg .ks-gear2{animation:ks-ccw 4.5s linear infinite}
+svg .ks-gear1{animation:ks-cw 12s linear infinite}
+svg .ks-gear2{animation:ks-ccw 9s linear infinite}
 @keyframes ks-cw{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 @keyframes ks-ccw{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
 @media (prefers-reduced-motion:reduce){.ks-gear1,.ks-gear2{animation:none!important}}</style>
