@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "repos": [
   {
    "repo": "resque/resque",
@@ -43,20 +43,20 @@
    "total": 17
   },
   {
-   "repo": "structuredmerge/structuredmerge-ruby",
-   "name": "structuredmerge-ruby",
-   "owner": "structuredmerge",
-   "gain": 16,
-   "gain30": 0,
-   "total": 19
-  },
-  {
    "repo": "ruby-oauth/auth-sanitizer",
    "name": "auth-sanitizer",
    "owner": "ruby-oauth",
    "gain": 15,
    "gain30": 0,
    "total": 15
+  },
+  {
+   "repo": "structuredmerge/structuredmerge-ruby",
+   "name": "structuredmerge-ruby",
+   "owner": "structuredmerge",
+   "gain": 14,
+   "gain30": 0,
+   "total": 19
   },
   {
    "repo": "rdp/os",
