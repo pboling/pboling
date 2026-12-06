@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "repos": [
   {
    "repo": "resque/resque",
@@ -51,14 +51,6 @@
    "total": 15
   },
   {
-   "repo": "structuredmerge/structuredmerge-ruby",
-   "name": "structuredmerge-ruby",
-   "owner": "structuredmerge",
-   "gain": 14,
-   "gain30": 0,
-   "total": 19
-  },
-  {
    "repo": "rdp/os",
    "name": "os",
    "owner": "rdp",
@@ -81,6 +73,14 @@
    "gain": 12,
    "gain30": 0,
    "total": 22
+  },
+  {
+   "repo": "structuredmerge/structuredmerge-ruby",
+   "name": "structuredmerge-ruby",
+   "owner": "structuredmerge",
+   "gain": 12,
+   "gain30": 0,
+   "total": 19
   },
   {
    "repo": "galtzo-floss/turbo_tests2",
