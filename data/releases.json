@@ -1,5 +1,117 @@
 [
  {
+  "name": "timecop-rspec",
+  "version": "1.0.4",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:14:18.562Z",
+  "url": "https://rubygems.org/gems/timecop-rspec/versions/1.0.4",
+  "registry": "rubygems"
+ },
+ {
+  "name": "spyke-connection_lambda",
+  "version": "1.0.1",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:14:17.885Z",
+  "url": "https://rubygems.org/gems/spyke-connection_lambda/versions/1.0.1",
+  "registry": "rubygems"
+ },
+ {
+  "name": "gem_bench",
+  "version": "2.0.8",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:13:14.720Z",
+  "url": "https://rubygems.org/gems/gem_bench/versions/2.0.8",
+  "registry": "rubygems"
+ },
+ {
+  "name": "shields-badge",
+  "version": "1.0.2",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:13:09.970Z",
+  "url": "https://rubygems.org/gems/shields-badge/versions/1.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "silent_stream",
+  "version": "1.0.14",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:10:15.248Z",
+  "url": "https://rubygems.org/gems/silent_stream/versions/1.0.14",
+  "registry": "rubygems"
+ },
+ {
+  "name": "library_tree",
+  "version": "1.0.1",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:08:25.200Z",
+  "url": "https://rubygems.org/gems/library_tree/versions/1.0.1",
+  "registry": "rubygems"
+ },
+ {
+  "name": "require_bench",
+  "version": "1.0.6",
+  "date": "2026-12-06",
+  "at": "2026-12-06T18:05:14.118Z",
+  "url": "https://rubygems.org/gems/require_bench/versions/1.0.6",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-jem-appraisals",
+  "version": "0.1.11",
+  "date": "2026-12-06",
+  "at": "2026-12-06T15:32:28.822Z",
+  "url": "https://rubygems.org/gems/kettle-jem-appraisals/versions/0.1.11",
+  "registry": "rubygems"
+ },
+ {
+  "name": "appraisal2-rubocop",
+  "version": "1.0.8",
+  "date": "2026-12-06",
+  "at": "2026-12-06T15:31:10.354Z",
+  "url": "https://rubygems.org/gems/appraisal2-rubocop/versions/1.0.8",
+  "registry": "rubygems"
+ },
+ {
+  "name": "appraisal2",
+  "version": "3.2.9",
+  "date": "2026-12-06",
+  "at": "2026-12-06T15:22:40.158Z",
+  "url": "https://rubygems.org/gems/appraisal2/versions/3.2.9",
+  "registry": "rubygems"
+ },
+ {
+  "name": "gem_mine",
+  "version": "0.1.12",
+  "date": "2026-12-06",
+  "at": "2026-12-06T15:10:15.084Z",
+  "url": "https://rubygems.org/gems/gem_mine/versions/0.1.12",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.0.0",
+  "date": "2026-12-06",
+  "at": "2026-12-06T13:00:17.513Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.0.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.0.0",
+  "date": "2026-12-06",
+  "at": "2026-12-06T13:00:16.067Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.0.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.0.0",
+  "date": "2026-12-06",
+  "at": "2026-12-06T13:00:13.301Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.0.0",
+  "registry": "rubygems"
+ },
+ {
   "name": "kettle-family",
   "version": "1.3.73",
   "date": "2026-12-06",
@@ -125,118 +237,6 @@
   "date": "2026-12-06",
   "at": "2026-12-06T04:15:13.936Z",
   "url": "https://rubygems.org/gems/flag_shih_tzu/versions/1.0.9",
-  "registry": "rubygems"
- },
- {
-  "name": "include_with_respect",
-  "version": "1.0.3",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:44.137Z",
-  "url": "https://rubygems.org/gems/include_with_respect/versions/1.0.3",
-  "registry": "rubygems"
- },
- {
-  "name": "active_security",
-  "version": "1.0.3",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:34.907Z",
-  "url": "https://rubygems.org/gems/active_security/versions/1.0.3",
-  "registry": "rubygems"
- },
- {
-  "name": "gem_bench",
-  "version": "2.0.7",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:33.902Z",
-  "url": "https://rubygems.org/gems/gem_bench/versions/2.0.7",
-  "registry": "rubygems"
- },
- {
-  "name": "activerecord-transactionable",
-  "version": "3.0.5",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:29.983Z",
-  "url": "https://rubygems.org/gems/activerecord-transactionable/versions/3.0.5",
-  "registry": "rubygems"
- },
- {
-  "name": "activerecord-tablefree",
-  "version": "3.1.10",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:29.363Z",
-  "url": "https://rubygems.org/gems/activerecord-tablefree/versions/3.1.10",
-  "registry": "rubygems"
- },
- {
-  "name": "activesupport-logger",
-  "version": "3.0.2",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:27.948Z",
-  "url": "https://rubygems.org/gems/activesupport-logger/versions/3.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "month-serializer",
-  "version": "1.0.6",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:58:13.941Z",
-  "url": "https://rubygems.org/gems/month-serializer/versions/1.0.6",
-  "registry": "rubygems"
- },
- {
-  "name": "debug_logging",
-  "version": "4.1.8",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:31.863Z",
-  "url": "https://rubygems.org/gems/debug_logging/versions/4.1.8",
-  "registry": "rubygems"
- },
- {
-  "name": "gitmoji-regex",
-  "version": "2.0.19",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:29.789Z",
-  "url": "https://rubygems.org/gems/gitmoji-regex/versions/2.0.19",
-  "registry": "rubygems"
- },
- {
-  "name": "rspec-stubbed_env",
-  "version": "1.0.21",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:24.153Z",
-  "url": "https://rubygems.org/gems/rspec-stubbed_env/versions/1.0.21",
-  "registry": "rubygems"
- },
- {
-  "name": "yard-fence",
-  "version": "0.9.13",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:22.824Z",
-  "url": "https://rubygems.org/gems/yard-fence/versions/0.9.13",
-  "registry": "rubygems"
- },
- {
-  "name": "rspec-pending_for",
-  "version": "0.1.31",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:18.252Z",
-  "url": "https://rubygems.org/gems/rspec-pending_for/versions/0.1.31",
-  "registry": "rubygems"
- },
- {
-  "name": "yaml-converter",
-  "version": "0.2.10",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:16.183Z",
-  "url": "https://rubygems.org/gems/yaml-converter/versions/0.2.10",
-  "registry": "rubygems"
- },
- {
-  "name": "stone_checksums",
-  "version": "1.0.13",
-  "date": "2026-12-06",
-  "at": "2026-12-06T03:55:15.455Z",
-  "url": "https://rubygems.org/gems/stone_checksums/versions/1.0.13",
   "registry": "rubygems"
  }
 ]
