@@ -1,5 +1,13 @@
 [
  {
+  "name": "kettle-dev",
+  "version": "3.1.45",
+  "date": "2026-12-07",
+  "at": "2026-12-07T03:56:13.718Z",
+  "url": "https://rubygems.org/gems/kettle-dev/versions/3.1.45",
+  "registry": "rubygems"
+ },
+ {
   "name": "timecop-rspec",
   "version": "1.0.4",
   "date": "2026-12-06",
@@ -229,14 +237,6 @@
   "date": "2026-12-06",
   "at": "2026-12-06T04:19:36.838Z",
   "url": "https://rubygems.org/gems/turbo_tests2/versions/4.0.4",
-  "registry": "rubygems"
- },
- {
-  "name": "flag_shih_tzu",
-  "version": "1.0.9",
-  "date": "2026-12-06",
-  "at": "2026-12-06T04:15:13.936Z",
-  "url": "https://rubygems.org/gems/flag_shih_tzu/versions/1.0.9",
   "registry": "rubygems"
  }
 ]

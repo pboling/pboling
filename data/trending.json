@@ -1,12 +1,12 @@
 {
  "days": 365,
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "repos": [
   {
    "repo": "resque/resque",
    "name": "resque",
    "owner": "resque",
-   "gain": 57,
+   "gain": 56,
    "gain30": 0,
    "total": 9468
   },
@@ -75,14 +75,6 @@
    "total": 22
   },
   {
-   "repo": "structuredmerge/structuredmerge-ruby",
-   "name": "structuredmerge-ruby",
-   "owner": "structuredmerge",
-   "gain": 12,
-   "gain30": 0,
-   "total": 19
-  },
-  {
    "repo": "galtzo-floss/turbo_tests2",
    "name": "turbo_tests2",
    "owner": "galtzo-floss",
@@ -97,6 +89,14 @@
    "gain": 8,
    "gain30": 0,
    "total": 22
+  },
+  {
+   "repo": "structuredmerge/structuredmerge-ruby",
+   "name": "structuredmerge-ruby",
+   "owner": "structuredmerge",
+   "gain": 8,
+   "gain30": 0,
+   "total": 19
   }
  ]
 }
