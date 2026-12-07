@@ -4,7 +4,7 @@ Theme: galtzo.com card motif + sm-urb-design (StructuredMerge) palette. Determin
 import json, math, pathlib, random, datetime, textwrap
 from xml.sax.saxutils import escape as _esc
 def esc(t): return _esc(str(t), {'"': "&quot;"})
-import yaml, pngalpha, city
+import yaml, pngalpha, city, board_feed
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets" / "profile"; OUT.mkdir(parents=True, exist_ok=True)
@@ -991,4 +991,14 @@ def site_card(p):
         "spark": spark(p),
     }
 (ROOT/"data"/"cards.json").write_text(json.dumps({"cards": [site_card(p) for p in ranked]}, indent=1, ensure_ascii=False) + "\n")
+board_feed.write_board_feed(
+    ROOT / "data" / "board_feed.json",
+    board_feed.build_board_feed(
+        ranked[:TOP],
+        newp,
+        first_release_map=first_release,
+        scraped_at=scraped,
+        snapshot_date=TODAY,
+    ),
+)
 print("ok", tot_dl, day_dl, stars, n_proj)
