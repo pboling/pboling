@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "repos": [
   {
    "repo": "resque/resque",
@@ -91,12 +91,12 @@
    "total": 22
   },
   {
-   "repo": "structuredmerge/structuredmerge-ruby",
-   "name": "structuredmerge-ruby",
-   "owner": "structuredmerge",
-   "gain": 8,
+   "repo": "contriboss/gemfile-go",
+   "name": "gemfile-go",
+   "owner": "contriboss",
+   "gain": 5,
    "gain30": 0,
-   "total": 19
+   "total": 5
   }
  ]
 }
