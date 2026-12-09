@@ -1,5 +1,29 @@
 [
  {
+  "name": "tree_sitter_language_pack",
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "at": "2026-12-08T21:20:08.522Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "at": "2026-12-08T21:20:06.890Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "at": "2026-12-08T21:20:04.091Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
+  "registry": "rubygems"
+ },
+ {
   "name": "smorg-rb",
   "version": "8.0.1",
   "date": "2026-12-08",
@@ -213,30 +237,6 @@
   "date": "2026-12-08",
   "at": "2026-12-08T05:23:06.720Z",
   "url": "https://rubygems.org/gems/rust-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "plain-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:05.780Z",
-  "url": "https://rubygems.org/gems/plain-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "bash-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:04.475Z",
-  "url": "https://rubygems.org/gems/bash-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "binary-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:03.697Z",
-  "url": "https://rubygems.org/gems/binary-merge/versions/8.0.1",
   "registry": "rubygems"
  }
 ]
