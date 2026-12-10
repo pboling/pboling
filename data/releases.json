@@ -1,5 +1,21 @@
 [
  {
+  "name": "kettle-family",
+  "version": "1.3.75",
+  "date": "2026-12-10",
+  "at": "2026-12-10T02:22:29.299Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.75",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.74",
+  "date": "2026-12-09",
+  "at": "2026-12-09T15:10:19.416Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.74",
+  "registry": "rubygems"
+ },
+ {
   "name": "tree_sitter_language_pack",
   "version": "2.1.0",
   "date": "2026-12-08",
@@ -221,22 +237,6 @@
   "date": "2026-12-08",
   "at": "2026-12-08T05:23:08.611Z",
   "url": "https://rubygems.org/gems/config-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "markdown-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:08.072Z",
-  "url": "https://rubygems.org/gems/markdown-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "rust-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:06.720Z",
-  "url": "https://rubygems.org/gems/rust-merge/versions/8.0.1",
   "registry": "rubygems"
  }
 ]
