@@ -1,242 +1,242 @@
 [
  {
-  "name": "kettle-family",
-  "version": "1.3.75",
-  "date": "2026-12-10",
-  "at": "2026-12-10T02:22:29.299Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.75",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-family",
-  "version": "1.3.74",
-  "date": "2026-12-09",
-  "at": "2026-12-09T15:10:19.416Z",
-  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.74",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.1.0",
-  "date": "2026-12-08",
-  "at": "2026-12-08T21:20:08.522Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.1.0",
-  "date": "2026-12-08",
-  "at": "2026-12-08T21:20:06.890Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.1.0",
-  "date": "2026-12-08",
-  "at": "2026-12-08T21:20:04.091Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.1.0",
-  "registry": "rubygems"
- },
- {
-  "name": "smorg-rb",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:31:45.222Z",
-  "url": "https://rubygems.org/gems/smorg-rb/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "kettle-jem",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:31:28.345Z",
-  "url": "https://rubygems.org/gems/kettle-jem/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
   "name": "ast-merge-git",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:28:06.862Z",
-  "url": "https://rubygems.org/gems/ast-merge-git/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr-ruby-prism",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:27:39.824Z",
-  "url": "https://rubygems.org/gems/ast-crispr-ruby-prism/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:22:57.324Z",
+  "url": "https://rubygems.org/gems/ast-merge-git/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "ast-crispr-markdown-markly",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:27:38.904Z",
-  "url": "https://rubygems.org/gems/ast-crispr-markdown-markly/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:22:30.403Z",
+  "url": "https://rubygems.org/gems/ast-crispr-markdown-markly/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "ast-crispr-ruby-prism",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:22:29.333Z",
+  "url": "https://rubygems.org/gems/ast-crispr-ruby-prism/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "ast-crispr-yaml-psych",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:27:20.342Z",
-  "url": "https://rubygems.org/gems/ast-crispr-yaml-psych/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:22:08.129Z",
+  "url": "https://rubygems.org/gems/ast-crispr-yaml-psych/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "ast-crispr-toml",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:33.913Z",
-  "url": "https://rubygems.org/gems/ast-crispr-toml/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "parslet-toml-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:33.172Z",
-  "url": "https://rubygems.org/gems/parslet-toml-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:17.732Z",
+  "url": "https://rubygems.org/gems/ast-crispr-toml/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "psych-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:32.317Z",
-  "url": "https://rubygems.org/gems/psych-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:16.821Z",
+  "url": "https://rubygems.org/gems/psych-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
-  "name": "markly-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:31.238Z",
-  "url": "https://rubygems.org/gems/markly-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "citrus-toml-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:30.227Z",
-  "url": "https://rubygems.org/gems/citrus-toml-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "html-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:29.266Z",
-  "url": "https://rubygems.org/gems/html-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-template",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:28.273Z",
-  "url": "https://rubygems.org/gems/ast-template/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "kramdown-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:27.063Z",
-  "url": "https://rubygems.org/gems/kramdown-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "dotenv-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:26.163Z",
-  "url": "https://rubygems.org/gems/dotenv-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "commonmarker-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:25.134Z",
-  "url": "https://rubygems.org/gems/commonmarker-merge/versions/8.0.1",
+  "name": "parslet-toml-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:15.980Z",
+  "url": "https://rubygems.org/gems/parslet-toml-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "zip-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:24.085Z",
-  "url": "https://rubygems.org/gems/zip-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:14.699Z",
+  "url": "https://rubygems.org/gems/zip-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "prism-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:25:23.296Z",
-  "url": "https://rubygems.org/gems/prism-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:13.857Z",
+  "url": "https://rubygems.org/gems/prism-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "dotenv-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:13.100Z",
+  "url": "https://rubygems.org/gems/dotenv-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "commonmarker-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:11.751Z",
+  "url": "https://rubygems.org/gems/commonmarker-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "citrus-toml-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:10.775Z",
+  "url": "https://rubygems.org/gems/citrus-toml-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "markly-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:10.064Z",
+  "url": "https://rubygems.org/gems/markly-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "ast-template",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:09.127Z",
+  "url": "https://rubygems.org/gems/ast-template/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "html-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:07.711Z",
+  "url": "https://rubygems.org/gems/html-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kramdown-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:20:06.640Z",
+  "url": "https://rubygems.org/gems/kramdown-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "yaml-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:14.665Z",
-  "url": "https://rubygems.org/gems/yaml-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:51.218Z",
+  "url": "https://rubygems.org/gems/yaml-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "typescript-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:13.718Z",
-  "url": "https://rubygems.org/gems/typescript-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:50.158Z",
+  "url": "https://rubygems.org/gems/typescript-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "toml-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:12.724Z",
-  "url": "https://rubygems.org/gems/toml-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "json-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:11.832Z",
-  "url": "https://rubygems.org/gems/json-merge/versions/8.0.1",
-  "registry": "rubygems"
- },
- {
-  "name": "ruby-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:10.806Z",
-  "url": "https://rubygems.org/gems/ruby-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:49.179Z",
+  "url": "https://rubygems.org/gems/toml-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "rbs-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:09.755Z",
-  "url": "https://rubygems.org/gems/rbs-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:48.307Z",
+  "url": "https://rubygems.org/gems/rbs-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "markdown-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:47.815Z",
+  "url": "https://rubygems.org/gems/markdown-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "bash-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:46.340Z",
+  "url": "https://rubygems.org/gems/bash-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "rust-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:45.352Z",
+  "url": "https://rubygems.org/gems/rust-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "ast-crispr",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:44.592Z",
+  "url": "https://rubygems.org/gems/ast-crispr/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "json-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:43.380Z",
+  "url": "https://rubygems.org/gems/json-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "binary-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:42.334Z",
+  "url": "https://rubygems.org/gems/binary-merge/versions/8.0.2",
   "registry": "rubygems"
  },
  {
   "name": "config-merge",
-  "version": "8.0.1",
-  "date": "2026-12-08",
-  "at": "2026-12-08T05:23:08.611Z",
-  "url": "https://rubygems.org/gems/config-merge/versions/8.0.1",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:41.215Z",
+  "url": "https://rubygems.org/gems/config-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "go-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:40.211Z",
+  "url": "https://rubygems.org/gems/go-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "plain-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:39.117Z",
+  "url": "https://rubygems.org/gems/plain-merge/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "ruby-merge",
+  "version": "8.0.2",
+  "date": "2026-12-10",
+  "at": "2026-12-10T19:17:38.464Z",
+  "url": "https://rubygems.org/gems/ruby-merge/versions/8.0.2",
   "registry": "rubygems"
  }
 ]
