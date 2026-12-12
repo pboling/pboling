@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "repos": [
   {
    "repo": "resque/resque",
@@ -14,7 +14,7 @@
    "repo": "ruby-oauth/oauth2",
    "name": "oauth2",
    "owner": "ruby-oauth",
-   "gain": 37,
+   "gain": 36,
    "gain30": 0,
    "total": 2181
   },
@@ -22,7 +22,7 @@
    "repo": "contriboss/ore-light",
    "name": "ore-light",
    "owner": "contriboss",
-   "gain": 21,
+   "gain": 20,
    "gain30": 0,
    "total": 61
   },

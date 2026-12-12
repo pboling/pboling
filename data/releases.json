@@ -1,5 +1,45 @@
 [
  {
+  "name": "smorg-rb",
+  "version": "8.0.2",
+  "date": "2026-12-12",
+  "at": "2026-12-12T06:33:32.945Z",
+  "url": "https://rubygems.org/gems/smorg-rb/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-jem",
+  "version": "8.0.2",
+  "date": "2026-12-12",
+  "at": "2026-12-12T06:33:14.092Z",
+  "url": "https://rubygems.org/gems/kettle-jem/versions/8.0.2",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-family",
+  "version": "1.3.79",
+  "date": "2026-12-12",
+  "at": "2026-12-12T05:58:32.992Z",
+  "url": "https://rubygems.org/gems/kettle-family/versions/1.3.79",
+  "registry": "rubygems"
+ },
+ {
+  "name": "gem_mine",
+  "version": "0.1.13",
+  "date": "2026-12-12",
+  "at": "2026-12-12T04:28:08.984Z",
+  "url": "https://rubygems.org/gems/gem_mine/versions/0.1.13",
+  "registry": "rubygems"
+ },
+ {
+  "name": "kettle-dev",
+  "version": "3.1.47",
+  "date": "2026-12-12",
+  "at": "2026-12-12T04:21:03.589Z",
+  "url": "https://rubygems.org/gems/kettle-dev/versions/3.1.47",
+  "registry": "rubygems"
+ },
+ {
   "name": "kettle-family",
   "version": "1.3.78",
   "date": "2026-12-11",
@@ -197,46 +237,6 @@
   "date": "2026-12-10",
   "at": "2026-12-10T19:17:46.340Z",
   "url": "https://rubygems.org/gems/bash-merge/versions/8.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "rust-merge",
-  "version": "8.0.2",
-  "date": "2026-12-10",
-  "at": "2026-12-10T19:17:45.352Z",
-  "url": "https://rubygems.org/gems/rust-merge/versions/8.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "ast-crispr",
-  "version": "8.0.2",
-  "date": "2026-12-10",
-  "at": "2026-12-10T19:17:44.592Z",
-  "url": "https://rubygems.org/gems/ast-crispr/versions/8.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "json-merge",
-  "version": "8.0.2",
-  "date": "2026-12-10",
-  "at": "2026-12-10T19:17:43.380Z",
-  "url": "https://rubygems.org/gems/json-merge/versions/8.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "binary-merge",
-  "version": "8.0.2",
-  "date": "2026-12-10",
-  "at": "2026-12-10T19:17:42.334Z",
-  "url": "https://rubygems.org/gems/binary-merge/versions/8.0.2",
-  "registry": "rubygems"
- },
- {
-  "name": "config-merge",
-  "version": "8.0.2",
-  "date": "2026-12-10",
-  "at": "2026-12-10T19:17:41.215Z",
-  "url": "https://rubygems.org/gems/config-merge/versions/8.0.2",
   "registry": "rubygems"
  }
 ]
