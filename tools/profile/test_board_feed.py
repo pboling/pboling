@@ -84,5 +84,10 @@ class BoardFeedTest(unittest.TestCase):
             self.assertNotIn(forbidden, raw)
 
 
+    def test_first_commit_is_iso_and_distinct_from_release(self):
+        self.assertEqual(board_feed.first_commit_for({"first_commit_by_person_on": "2022/12/11"}), "2022-12-11")
+        self.assertIsNone(board_feed.first_commit_for({}))
+
+
 if __name__ == "__main__":
     unittest.main()

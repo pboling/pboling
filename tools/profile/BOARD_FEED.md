@@ -28,6 +28,7 @@
           "total_downloads": 123456789,
           "downloads_human": "123.5M",
           "first_release_date": "2010-01-01",
+          "first_commit_by_person_on": "2017-12-15",
           "metric_label": "lifetime_downloads",
           "metric_value": "123.5M"
         }
@@ -57,3 +58,7 @@ Each entry's `href` is resolved deterministically:
 - **Automatic refresh**: `.github/workflows/profile.yml` runs `python3 tools/profile/render.py` every 6 hours and commits `data/board_feed.json` alongside `data/cards.json` and the rendered SVGs.
 - **Offline / cached builds**: Consumers can check in or cache `data/board_feed.json` (no API calls or credentials required).
 - **Parity check**: Run `python3 -m unittest tools/profile/test_board_feed.py`.
+
+## "Since" year
+
+`first_release_date` is the project's first release, which may predate the owner (inherited projects). Display "SINCE <year>" from `first_commit_by_person_on` when present, falling back to `first_release_date`.

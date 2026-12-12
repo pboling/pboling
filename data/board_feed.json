@@ -25,6 +25,7 @@
           "total_downloads": 495356319,
           "downloads_human": "495.4M",
           "first_release_date": "2009-12-17",
+          "first_commit_by_person_on": "2022-12-11",
           "metric_label": "lifetime_downloads",
           "metric_value": "495.4M"
         },
@@ -40,6 +41,7 @@
           "total_downloads": 290882225,
           "downloads_human": "290.9M",
           "first_release_date": "2010-04-22",
+          "first_commit_by_person_on": "2017-12-15",
           "metric_label": "lifetime_downloads",
           "metric_value": "290.9M"
         },
@@ -55,6 +57,7 @@
           "total_downloads": 176414225,
           "downloads_human": "176.4M",
           "first_release_date": "2009-07-25",
+          "first_commit_by_person_on": "2018-03-01",
           "metric_label": "lifetime_downloads",
           "metric_value": "176.4M"
         },
@@ -70,6 +73,7 @@
           "total_downloads": 157952805,
           "downloads_human": "158.0M",
           "first_release_date": "2022-06-20",
+          "first_commit_by_person_on": "2022-06-20",
           "metric_label": "lifetime_downloads",
           "metric_value": "158.0M"
         },
@@ -85,6 +89,7 @@
           "total_downloads": 142564482,
           "downloads_human": "142.6M",
           "first_release_date": "2022-08-26",
+          "first_commit_by_person_on": "2022-08-26",
           "metric_label": "lifetime_downloads",
           "metric_value": "142.6M"
         },
@@ -100,6 +105,7 @@
           "total_downloads": 104243124,
           "downloads_human": "104.2M",
           "first_release_date": "2026-03-16",
+          "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
           "metric_value": "104.2M"
         },
@@ -115,6 +121,7 @@
           "total_downloads": 56491699,
           "downloads_human": "56.5M",
           "first_release_date": "2009-11-03",
+          "first_commit_by_person_on": "2024-05-17",
           "metric_label": "lifetime_downloads",
           "metric_value": "56.5M"
         },
@@ -130,6 +137,7 @@
           "total_downloads": 31088255,
           "downloads_human": "31.1M",
           "first_release_date": "2022-08-26",
+          "first_commit_by_person_on": "2022-08-23",
           "metric_label": "lifetime_downloads",
           "metric_value": "31.1M"
         },
@@ -145,6 +153,7 @@
           "total_downloads": 22528220,
           "downloads_human": "22.5M",
           "first_release_date": "2026-05-15",
+          "first_commit_by_person_on": "2026-04-06",
           "metric_label": "lifetime_downloads",
           "metric_value": "22.5M"
         },
@@ -160,6 +169,7 @@
           "total_downloads": 15514031,
           "downloads_human": "15.5M",
           "first_release_date": "2026-06-18",
+          "first_commit_by_person_on": "2026-06-18",
           "metric_label": "lifetime_downloads",
           "metric_value": "15.5M"
         },
@@ -175,6 +185,7 @@
           "total_downloads": 13936756,
           "downloads_human": "13.9M",
           "first_release_date": "2012-02-26",
+          "first_commit_by_person_on": "2016-05-24",
           "metric_label": "lifetime_downloads",
           "metric_value": "13.9M"
         },
@@ -190,6 +201,7 @@
           "total_downloads": 13865054,
           "downloads_human": "13.9M",
           "first_release_date": "2009-07-25",
+          "first_commit_by_person_on": "2024-08-31",
           "metric_label": "lifetime_downloads",
           "metric_value": "13.9M"
         },
@@ -205,6 +217,7 @@
           "total_downloads": 8408654,
           "downloads_human": "8.4M",
           "first_release_date": "2009-07-25",
+          "first_commit_by_person_on": "2024-09-04",
           "metric_label": "lifetime_downloads",
           "metric_value": "8.4M"
         },
@@ -220,6 +233,7 @@
           "total_downloads": 7191143,
           "downloads_human": "7.2M",
           "first_release_date": "2011-03-09",
+          "first_commit_by_person_on": "2009-10-20",
           "metric_label": "lifetime_downloads",
           "metric_value": "7.2M"
         },
@@ -235,6 +249,7 @@
           "total_downloads": 5026313,
           "downloads_human": "5.0M",
           "first_release_date": "2011-10-26",
+          "first_commit_by_person_on": "2025-04-30",
           "metric_label": "lifetime_downloads",
           "metric_value": "5.0M"
         },
@@ -250,6 +265,7 @@
           "total_downloads": 2995510,
           "downloads_human": "3.0M",
           "first_release_date": "2013-04-05",
+          "first_commit_by_person_on": "2013-04-05",
           "metric_label": "lifetime_downloads",
           "metric_value": "3.0M"
         },
@@ -265,6 +281,7 @@
           "total_downloads": 2835220,
           "downloads_human": "2.8M",
           "first_release_date": "2009-11-10",
+          "first_commit_by_person_on": "2008-11-15",
           "metric_label": "lifetime_downloads",
           "metric_value": "2.8M"
         },
@@ -280,6 +297,7 @@
           "total_downloads": 2492702,
           "downloads_human": "2.5M",
           "first_release_date": "2011-10-13",
+          "first_commit_by_person_on": "2020-05-01",
           "metric_label": "lifetime_downloads",
           "metric_value": "2.5M"
         },
@@ -295,6 +313,7 @@
           "total_downloads": 1783893,
           "downloads_human": "1.8M",
           "first_release_date": "2014-04-29",
+          "first_commit_by_person_on": "2023-02-21",
           "metric_label": "lifetime_downloads",
           "metric_value": "1.8M"
         },
@@ -310,6 +329,7 @@
           "total_downloads": 1608364,
           "downloads_human": "1.6M",
           "first_release_date": "2022-05-01",
+          "first_commit_by_person_on": "2022-05-07",
           "metric_label": "lifetime_downloads",
           "metric_value": "1.6M"
         },
@@ -325,6 +345,7 @@
           "total_downloads": 778680,
           "downloads_human": "778.7k",
           "first_release_date": "2011-10-26",
+          "first_commit_by_person_on": "2025-10-18",
           "metric_label": "lifetime_downloads",
           "metric_value": "778.7k"
         },
@@ -340,6 +361,7 @@
           "total_downloads": 673652,
           "downloads_human": "673.7k",
           "first_release_date": "2025-12-03",
+          "first_commit_by_person_on": null,
           "metric_label": "lifetime_downloads",
           "metric_value": "673.7k"
         },
@@ -355,6 +377,7 @@
           "total_downloads": 598565,
           "downloads_human": "598.6k",
           "first_release_date": "2018-10-06",
+          "first_commit_by_person_on": "2018-10-06",
           "metric_label": "lifetime_downloads",
           "metric_value": "598.6k"
         },
@@ -370,6 +393,7 @@
           "total_downloads": 592361,
           "downloads_human": "592.4k",
           "first_release_date": "2018-10-01",
+          "first_commit_by_person_on": "2018-10-01",
           "metric_label": "lifetime_downloads",
           "metric_value": "592.4k"
         }
@@ -392,6 +416,7 @@
           "total_downloads": 384887,
           "downloads_human": "384.9k",
           "first_release_date": "2026-05-23",
+          "first_commit_by_person_on": "2026-03-19",
           "metric_label": "downloads_since_first_release",
           "metric_value": "384.9k · 2026-05-23"
         },
@@ -407,6 +432,7 @@
           "total_downloads": 154763,
           "downloads_human": "154.8k",
           "first_release_date": "2026-06-27",
+          "first_commit_by_person_on": "2026-06-27",
           "metric_label": "downloads_since_first_release",
           "metric_value": "154.8k · 2026-06-27"
         },
@@ -422,6 +448,7 @@
           "total_downloads": 144273,
           "downloads_human": "144.3k",
           "first_release_date": "2026-07-23",
+          "first_commit_by_person_on": "2026-07-22",
           "metric_label": "downloads_since_first_release",
           "metric_value": "144.3k · 2026-07-23"
         },
@@ -437,6 +464,7 @@
           "total_downloads": 143662,
           "downloads_human": "143.7k",
           "first_release_date": "2026-06-10",
+          "first_commit_by_person_on": "2026-06-08",
           "metric_label": "downloads_since_first_release",
           "metric_value": "143.7k · 2026-06-10"
         },
@@ -452,6 +480,7 @@
           "total_downloads": 140610,
           "downloads_human": "140.6k",
           "first_release_date": "2026-07-25",
+          "first_commit_by_person_on": "2026-07-25",
           "metric_label": "downloads_since_first_release",
           "metric_value": "140.6k · 2026-07-25"
         },
@@ -467,6 +496,7 @@
           "total_downloads": 67142,
           "downloads_human": "67.1k",
           "first_release_date": "2026-10-15",
+          "first_commit_by_person_on": "2026-10-15",
           "metric_label": "downloads_since_first_release",
           "metric_value": "67.1k · 2026-10-15"
         },
@@ -482,6 +512,7 @@
           "total_downloads": 52371,
           "downloads_human": "52.4k",
           "first_release_date": "2026-02-21",
+          "first_commit_by_person_on": "2026-02-21",
           "metric_label": "downloads_since_first_release",
           "metric_value": "52.4k · 2026-02-21"
         },
@@ -497,6 +528,7 @@
           "total_downloads": 47927,
           "downloads_human": "47.9k",
           "first_release_date": "2026-06-06",
+          "first_commit_by_person_on": "2026-06-06",
           "metric_label": "downloads_since_first_release",
           "metric_value": "47.9k · 2026-06-06"
         },
@@ -512,6 +544,7 @@
           "total_downloads": 47714,
           "downloads_human": "47.7k",
           "first_release_date": "2026-07-19",
+          "first_commit_by_person_on": "2026-03-14",
           "metric_label": "downloads_since_first_release",
           "metric_value": "47.7k · 2026-07-19"
         },
@@ -527,6 +560,7 @@
           "total_downloads": 45876,
           "downloads_human": "45.9k",
           "first_release_date": "2026-03-26",
+          "first_commit_by_person_on": "2026-03-11",
           "metric_label": "downloads_since_first_release",
           "metric_value": "45.9k · 2026-03-26"
         }
