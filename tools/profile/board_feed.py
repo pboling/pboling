@@ -55,6 +55,16 @@ def first_release_for(project: dict[str, Any], first_release_map: dict[str, str]
     return str(raw)[:10]
 
 
+def first_commit_for(project: dict[str, Any]) -> str | None:
+    """The owner's own first commit (ISO date), e.g. ``2022/12/11`` -> ``2022-12-11``.
+
+    Unlike ``first_release_date``, this is not the project's first release, which for
+    inherited projects predates the owner's involvement. Consumers show "SINCE" from it.
+    """
+    raw = str(project.get("first_commit_by_person_on") or "").strip().replace("/", "-")
+    return raw[:10] or None
+
+
 def build_entry(
     group_id: str,
     position: int,
@@ -85,6 +95,7 @@ def build_entry(
         "total_downloads": downloads,
         "downloads_human": downloads_human,
         "first_release_date": first_rel,
+        "first_commit_by_person_on": first_commit_for(project),
         "metric_label": metric_label,
         "metric_value": metric_value,
     }
