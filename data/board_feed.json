@@ -22,12 +22,12 @@
           "repo_url": "https://github.com/rdp/os",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 495356319,
-          "downloads_human": "495.4M",
+          "total_downloads": 495731350,
+          "downloads_human": "495.7M",
           "first_release_date": "2009-12-17",
           "first_commit_by_person_on": "2022-12-11",
           "metric_label": "lifetime_downloads",
-          "metric_value": "495.4M"
+          "metric_value": "495.7M"
         },
         {
           "group": "top_24",
@@ -102,12 +102,12 @@
           "repo_url": "https://github.com/xberg-io/tree-sitter-language-pack",
           "ecosystem": "cargo",
           "role": "maintainer",
-          "total_downloads": 104827595,
-          "downloads_human": "104.8M",
+          "total_downloads": 104945161,
+          "downloads_human": "104.9M",
           "first_release_date": "2026-03-16",
           "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "104.8M"
+          "metric_value": "104.9M"
         },
         {
           "group": "top_24",
@@ -150,12 +150,12 @@
           "repo_url": "https://github.com/ruby-oauth/auth-sanitizer",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 22528220,
-          "downloads_human": "22.5M",
+          "total_downloads": 22696089,
+          "downloads_human": "22.7M",
           "first_release_date": "2026-05-15",
           "first_commit_by_person_on": "2026-04-06",
           "metric_label": "lifetime_downloads",
-          "metric_value": "22.5M"
+          "metric_value": "22.7M"
         },
         {
           "group": "top_24",
@@ -166,12 +166,12 @@
           "repo_url": "https://github.com/ruby-oauth/anonymous_loader",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 15514031,
-          "downloads_human": "15.5M",
+          "total_downloads": 15664486,
+          "downloads_human": "15.7M",
           "first_release_date": "2026-06-18",
           "first_commit_by_person_on": "2026-06-18",
           "metric_label": "lifetime_downloads",
-          "metric_value": "15.5M"
+          "metric_value": "15.7M"
         },
         {
           "group": "top_24",
@@ -182,12 +182,12 @@
           "repo_url": "https://github.com/Dynamoid/dynamoid",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 13936756,
-          "downloads_human": "13.9M",
+          "total_downloads": 13952813,
+          "downloads_human": "14.0M",
           "first_release_date": "2012-02-26",
           "first_commit_by_person_on": "2016-05-24",
           "metric_label": "lifetime_downloads",
-          "metric_value": "13.9M"
+          "metric_value": "14.0M"
         },
         {
           "group": "top_24",
@@ -230,7 +230,7 @@
           "repo_url": "https://github.com/galtzo-floss/flag_shih_tzu",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 7191143,
+          "total_downloads": 7202040,
           "downloads_human": "7.2M",
           "first_release_date": "2011-03-09",
           "first_commit_by_person_on": "2009-10-20",
@@ -262,7 +262,7 @@
           "repo_url": "https://github.com/galtzo-floss/gem_bench",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 2995510,
+          "total_downloads": 2997178,
           "downloads_human": "3.0M",
           "first_release_date": "2013-04-05",
           "first_commit_by_person_on": "2013-04-05",
@@ -310,7 +310,7 @@
           "repo_url": "https://github.com/galtzo-floss/seed_migration",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 1783893,
+          "total_downloads": 1784584,
           "downloads_human": "1.8M",
           "first_release_date": "2014-04-29",
           "first_commit_by_person_on": "2023-02-21",
@@ -326,7 +326,7 @@
           "repo_url": "https://github.com/rubocop-lts/rubocop-lts",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 1620028,
+          "total_downloads": 1625035,
           "downloads_human": "1.6M",
           "first_release_date": "2022-05-01",
           "first_commit_by_person_on": "2022-05-07",
@@ -358,12 +358,12 @@
           "repo_url": "https://github.com/structuredmerge/structuredmerge-ruby",
           "ecosystem": null,
           "role": "author",
-          "total_downloads": 706454,
-          "downloads_human": "706.5k",
+          "total_downloads": 711704,
+          "downloads_human": "711.7k",
           "first_release_date": "2025-12-03",
           "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "706.5k"
+          "metric_value": "711.7k"
         },
         {
           "group": "top_24",
@@ -413,12 +413,12 @@
           "repo_url": "https://github.com/galtzo-floss/turbo_tests2",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 384887,
-          "downloads_human": "384.9k",
+          "total_downloads": 391552,
+          "downloads_human": "391.6k",
           "first_release_date": "2026-05-23",
           "first_commit_by_person_on": "2026-03-19",
           "metric_label": "downloads_since_first_release",
-          "metric_value": "384.9k · 2026-05-23"
+          "metric_value": "391.6k · 2026-05-23"
         },
         {
           "group": "top_10_new",
@@ -455,6 +455,22 @@
         {
           "group": "top_10_new",
           "position": 4,
+          "name": "kettle-ndjson",
+          "href": "https://www.rubydoc.info/gems/kettle-ndjson/0.1.3",
+          "docs_url": "https://www.rubydoc.info/gems/kettle-ndjson/0.1.3",
+          "repo_url": "https://github.com/kettle-dev/kettle-ndjson",
+          "ecosystem": "rubygems",
+          "role": "author",
+          "total_downloads": 148170,
+          "downloads_human": "148.2k",
+          "first_release_date": "2026-07-25",
+          "first_commit_by_person_on": "2026-07-25",
+          "metric_label": "downloads_since_first_release",
+          "metric_value": "148.2k · 2026-07-25"
+        },
+        {
+          "group": "top_10_new",
+          "position": 5,
           "name": "kettle-family",
           "href": "https://www.rubydoc.info/gems/kettle-family/1.2.11",
           "docs_url": "https://www.rubydoc.info/gems/kettle-family/1.2.11",
@@ -470,22 +486,6 @@
         },
         {
           "group": "top_10_new",
-          "position": 5,
-          "name": "kettle-ndjson",
-          "href": "https://www.rubydoc.info/gems/kettle-ndjson/0.1.3",
-          "docs_url": "https://www.rubydoc.info/gems/kettle-ndjson/0.1.3",
-          "repo_url": "https://github.com/kettle-dev/kettle-ndjson",
-          "ecosystem": "rubygems",
-          "role": "author",
-          "total_downloads": 143689,
-          "downloads_human": "143.7k",
-          "first_release_date": "2026-07-25",
-          "first_commit_by_person_on": "2026-07-25",
-          "metric_label": "downloads_since_first_release",
-          "metric_value": "143.7k · 2026-07-25"
-        },
-        {
-          "group": "top_10_new",
           "position": 6,
           "name": "runtime_groups",
           "href": "https://www.rubydoc.info/gems/runtime_groups/0.1.3",
@@ -493,12 +493,12 @@
           "repo_url": "https://github.com/galtzo-floss/runtime_groups",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 70165,
-          "downloads_human": "70.2k",
+          "total_downloads": 73736,
+          "downloads_human": "73.7k",
           "first_release_date": "2026-10-15",
           "first_commit_by_person_on": "2026-10-15",
           "metric_label": "downloads_since_first_release",
-          "metric_value": "70.2k · 2026-10-15"
+          "metric_value": "73.7k · 2026-10-15"
         },
         {
           "group": "top_10_new",
@@ -551,18 +551,18 @@
         {
           "group": "top_10_new",
           "position": 10,
-          "name": "nomono",
-          "href": "https://www.rubydoc.info/gems/nomono/1.1.1",
-          "docs_url": "https://www.rubydoc.info/gems/nomono/1.1.1",
-          "repo_url": "https://github.com/kettle-dev/nomono",
+          "name": "kettle-changelog",
+          "href": "https://www.rubydoc.info/gems/kettle-changelog/1.0.13",
+          "docs_url": "https://www.rubydoc.info/gems/kettle-changelog/1.0.13",
+          "repo_url": "https://github.com/kettle-dev/kettle-changelog",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 48899,
-          "downloads_human": "48.9k",
-          "first_release_date": "2026-03-26",
-          "first_commit_by_person_on": "2026-03-11",
+          "total_downloads": 49196,
+          "downloads_human": "49.2k",
+          "first_release_date": "2026-08-11",
+          "first_commit_by_person_on": "2026-08-09",
           "metric_label": "downloads_since_first_release",
-          "metric_value": "48.9k · 2026-03-26"
+          "metric_value": "49.2k · 2026-08-11"
         }
       ]
     }
