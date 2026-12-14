@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-13",
-  "scraped_at": "2026-12-13",
+  "snapshot_date": "2026-12-14",
+  "scraped_at": "2026-12-14",
   "link_fallback_order": [
     "docs_site",
     "github_forge",
@@ -38,12 +38,12 @@
           "repo_url": "https://github.com/ruby-oauth/oauth2",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 291286371,
-          "downloads_human": "291.3M",
+          "total_downloads": 291461109,
+          "downloads_human": "291.5M",
           "first_release_date": "2010-04-22",
           "first_commit_by_person_on": "2017-12-15",
           "metric_label": "lifetime_downloads",
-          "metric_value": "291.3M"
+          "metric_value": "291.5M"
         },
         {
           "group": "top_24",
@@ -54,12 +54,12 @@
           "repo_url": "https://github.com/ruby-oauth/oauth",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 176543192,
-          "downloads_human": "176.5M",
+          "total_downloads": 176597345,
+          "downloads_human": "176.6M",
           "first_release_date": "2009-07-25",
           "first_commit_by_person_on": "2018-03-01",
           "metric_label": "lifetime_downloads",
-          "metric_value": "176.5M"
+          "metric_value": "176.6M"
         },
         {
           "group": "top_24",
@@ -70,12 +70,12 @@
           "repo_url": "https://github.com/ruby-oauth/version_gem",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 158244697,
-          "downloads_human": "158.2M",
+          "total_downloads": 158396383,
+          "downloads_human": "158.4M",
           "first_release_date": "2022-06-20",
           "first_commit_by_person_on": "2022-06-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "158.2M"
+          "metric_value": "158.4M"
         },
         {
           "group": "top_24",
@@ -86,12 +86,12 @@
           "repo_url": "https://github.com/ruby-oauth/snaky_hash",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 142843249,
-          "downloads_human": "142.8M",
+          "total_downloads": 142985867,
+          "downloads_human": "143.0M",
           "first_release_date": "2022-08-26",
           "first_commit_by_person_on": "2022-08-26",
           "metric_label": "lifetime_downloads",
-          "metric_value": "142.8M"
+          "metric_value": "143.0M"
         },
         {
           "group": "top_24",
@@ -102,12 +102,12 @@
           "repo_url": "https://github.com/xberg-io/tree-sitter-language-pack",
           "ecosystem": "cargo",
           "role": "maintainer",
-          "total_downloads": 104945161,
-          "downloads_human": "104.9M",
+          "total_downloads": 105639019,
+          "downloads_human": "105.6M",
           "first_release_date": "2026-03-16",
           "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "104.9M"
+          "metric_value": "105.6M"
         },
         {
           "group": "top_24",
@@ -118,12 +118,12 @@
           "repo_url": "https://github.com/resque/resque",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 56545838,
-          "downloads_human": "56.5M",
+          "total_downloads": 56573439,
+          "downloads_human": "56.6M",
           "first_release_date": "2009-11-03",
           "first_commit_by_person_on": "2024-05-17",
           "metric_label": "lifetime_downloads",
-          "metric_value": "56.5M"
+          "metric_value": "56.6M"
         },
         {
           "group": "top_24",
@@ -134,7 +134,7 @@
           "repo_url": "https://github.com/ruby-oauth/oauth-tty",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 31182767,
+          "total_downloads": 31223165,
           "downloads_human": "31.2M",
           "first_release_date": "2022-08-26",
           "first_commit_by_person_on": "2022-08-23",
@@ -198,7 +198,7 @@
           "repo_url": "https://github.com/ruby-openid/ruby-openid",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 13868642,
+          "total_downloads": 13870776,
           "downloads_human": "13.9M",
           "first_release_date": "2009-07-25",
           "first_commit_by_person_on": "2024-08-31",
@@ -214,7 +214,7 @@
           "repo_url": "https://github.com/ruby-openid/rack-openid",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 8410995,
+          "total_downloads": 8412713,
           "downloads_human": "8.4M",
           "first_release_date": "2009-07-25",
           "first_commit_by_person_on": "2024-09-04",
@@ -246,7 +246,7 @@
           "repo_url": "https://github.com/ruby-openid/omniauth-openid",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 5027661,
+          "total_downloads": 5028617,
           "downloads_human": "5.0M",
           "first_release_date": "2011-10-26",
           "first_commit_by_person_on": "2025-04-30",
@@ -278,7 +278,7 @@
           "repo_url": "https://github.com/galtzo-floss/sanitize_email",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 2838579,
+          "total_downloads": 2839354,
           "downloads_human": "2.8M",
           "first_release_date": "2009-11-10",
           "first_commit_by_person_on": "2008-11-15",
@@ -294,7 +294,7 @@
           "repo_url": "https://github.com/omniauth/omniauth-identity",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 2495398,
+          "total_downloads": 2496376,
           "downloads_human": "2.5M",
           "first_release_date": "2011-10-13",
           "first_commit_by_person_on": "2020-05-01",
@@ -326,7 +326,7 @@
           "repo_url": "https://github.com/rubocop-lts/rubocop-lts",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 1625035,
+          "total_downloads": 1627409,
           "downloads_human": "1.6M",
           "first_release_date": "2022-05-01",
           "first_commit_by_person_on": "2022-05-07",
@@ -342,12 +342,12 @@
           "repo_url": "https://github.com/omniauth/omniauth-ldap",
           "ecosystem": "rubygems",
           "role": "maintainer",
-          "total_downloads": 779059,
-          "downloads_human": "779.1k",
+          "total_downloads": 779507,
+          "downloads_human": "779.5k",
           "first_release_date": "2011-10-26",
           "first_commit_by_person_on": "2025-10-18",
           "metric_label": "lifetime_downloads",
-          "metric_value": "779.1k"
+          "metric_value": "779.5k"
         },
         {
           "group": "top_24",
@@ -358,12 +358,12 @@
           "repo_url": "https://github.com/structuredmerge/structuredmerge-ruby",
           "ecosystem": null,
           "role": "author",
-          "total_downloads": 711704,
-          "downloads_human": "711.7k",
+          "total_downloads": 713779,
+          "downloads_human": "713.8k",
           "first_release_date": "2025-12-03",
           "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "711.7k"
+          "metric_value": "713.8k"
         },
         {
           "group": "top_24",
@@ -374,12 +374,12 @@
           "repo_url": "https://github.com/galtzo-floss/rspec-stubbed_env",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 602375,
-          "downloads_human": "602.4k",
+          "total_downloads": 606516,
+          "downloads_human": "606.5k",
           "first_release_date": "2018-10-06",
           "first_commit_by_person_on": "2018-10-06",
           "metric_label": "lifetime_downloads",
-          "metric_value": "602.4k"
+          "metric_value": "606.5k"
         },
         {
           "group": "top_24",
@@ -390,12 +390,12 @@
           "repo_url": "https://github.com/galtzo-floss/rspec-block_is_expected",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 595375,
-          "downloads_human": "595.4k",
+          "total_downloads": 598946,
+          "downloads_human": "598.9k",
           "first_release_date": "2018-10-01",
           "first_commit_by_person_on": "2018-10-01",
           "metric_label": "lifetime_downloads",
-          "metric_value": "595.4k"
+          "metric_value": "598.9k"
         }
       ]
     },
