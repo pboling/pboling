@@ -15,12 +15,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: appraisal-rb/setup-ruby-flash@b04c0c9f2e443c909968abc828a0b53e77567cf9 # v2.15
+      - id: ruby
+        uses: appraisal-rb/setup-ruby-flash@v2
         with:
-          ruby-version: "4.0"
+          ruby-version: 'ruby'
           bundler: none
       - run: pip install pyyaml
-      - run: gem install kettle-sponsors --no-document
+      - id: ks-meta
+        run: |
+          gem_home="$HOME/.local/share/kettle-sponsors-gems"
+          echo "GEM_HOME=$gem_home" >> "$GITHUB_ENV"
+          echo "$gem_home/bin" >> "$GITHUB_PATH"
+          ver=$(gem list -r --exact kettle-sponsors | sed -n 's/^kettle-sponsors (\([^)]*\)).*/\1/p')
+          echo "version=${ver:-unknown}" >> "$GITHUB_OUTPUT"
+      - id: ks-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/kettle-sponsors-gems
+          key: kettle-sponsors-${{ runner.os }}-${{ steps.ruby.outputs.ruby-version }}-${{ steps.ks-meta.outputs.version }}
+      - if: steps.ks-cache.outputs.cache-hit != 'true'
+        run: gem install kettle-sponsors --no-document
       - run: python3 tools/profile/sync_data.py
       - run: python3 tools/profile/fetch.py pboling
       - run: python3 tools/profile/feeds.py
