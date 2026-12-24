@@ -1,6 +1,6 @@
 {
  "days": 365,
- "generated": "2026-12-18",
+ "generated": "2026-12-24",
  "repos": [
   {
    "repo": "resque/resque",
@@ -14,17 +14,9 @@
    "repo": "ruby-oauth/oauth2",
    "name": "oauth2",
    "owner": "ruby-oauth",
-   "gain": 35,
+   "gain": 33,
    "gain30": 0,
    "total": 2181
-  },
-  {
-   "repo": "contriboss/ore-light",
-   "name": "ore-light",
-   "owner": "contriboss",
-   "gain": 19,
-   "gain30": 0,
-   "total": 61
   },
   {
    "repo": "dynamoid/dynamoid",
@@ -41,6 +33,14 @@
    "gain": 17,
    "gain30": 0,
    "total": 17
+  },
+  {
+   "repo": "contriboss/ore-light",
+   "name": "ore-light",
+   "owner": "contriboss",
+   "gain": 16,
+   "gain30": 0,
+   "total": 61
   },
   {
    "repo": "ruby-oauth/auth-sanitizer",
@@ -91,12 +91,12 @@
    "total": 22
   },
   {
-   "repo": "contriboss/gemfile-go",
-   "name": "gemfile-go",
-   "owner": "contriboss",
-   "gain": 5,
+   "repo": "galtzo-floss/flag_shih_tzu",
+   "name": "flag_shih_tzu",
+   "owner": "galtzo-floss",
+   "gain": 4,
    "gain30": 0,
-   "total": 5
+   "total": 508
   }
  ]
 }
