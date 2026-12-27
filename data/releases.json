@@ -1,5 +1,13 @@
 [
  {
+  "name": "resque",
+  "version": "3.3.2",
+  "date": "2026-12-27",
+  "at": "2026-12-27T15:29:05.436Z",
+  "url": "https://rubygems.org/gems/resque/versions/3.3.2",
+  "registry": "rubygems"
+ },
+ {
   "name": "tree_sitter_language_pack",
   "version": "2.3.0",
   "date": "2026-12-27",
@@ -229,14 +237,6 @@
   "date": "2026-12-25",
   "at": "2026-12-25T00:35:29.341Z",
   "url": "https://rubygems.org/gems/plain-merge/versions/8.1.0",
-  "registry": "rubygems"
- },
- {
-  "name": "rbs-merge",
-  "version": "8.1.0",
-  "date": "2026-12-25",
-  "at": "2026-12-25T00:35:28.246Z",
-  "url": "https://rubygems.org/gems/rbs-merge/versions/8.1.0",
   "registry": "rubygems"
  }
 ]
