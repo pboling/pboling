@@ -1660,16 +1660,16 @@
   - ruby
   - security
   docs_site: https://oauth.galtzo.com
-  github_stars: 668
+  github_stars: 669
   gitlab_stars: 5
   codeberg_stars: 0
-  total_downloads: 177291664
+  total_downloads: 177302327
   daily_downloads: 54398
-  release_downloads: 454717
+  release_downloads: 457289
   release_date: 2026/11/08
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-26T13:59:09Z'
+  last_scrape_at: '2026-12-27T01:47:29Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth/blob/main/LICENSE.md
@@ -1708,13 +1708,13 @@
   github_stars: 7
   gitlab_stars: 1
   codeberg_stars: 1
-  total_downloads: 31730547
+  total_downloads: 31738431
   daily_downloads: 39904
-  release_downloads: 6363883
+  release_downloads: 6367671
   release_date: 2026/07/15
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-26T13:59:12Z'
+  last_scrape_at: '2026-12-27T01:47:32Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth-tty/blob/main/LICENSE.md
@@ -1750,16 +1750,16 @@
   - ruby
   - security
   docs_site: https://oauth2.galtzo.com
-  github_stars: 2179
+  github_stars: 2180
   gitlab_stars: 24
   codeberg_stars: 2
-  total_downloads: 293656418
+  total_downloads: 293699752
   daily_downloads: 169117
-  release_downloads: 2595560
+  release_downloads: 2612351
   release_date: 2026/10/25
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-26T13:59:16Z'
+  last_scrape_at: '2026-12-27T01:47:35Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth2/blob/main/LICENSE.md
@@ -1790,13 +1790,13 @@
   - security
   docs_site: https://omniauth-identity.galtzo.com
   github_stars: 364
-  total_downloads: 2507017
+  total_downloads: 2507132
   daily_downloads: 903
-  release_downloads: 32982
+  release_downloads: 33016
   release_date: 2026/07/15
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-26T13:59:19Z'
+  last_scrape_at: '2026-12-27T01:47:38Z'
   licenses:
   - MIT
   license_url: https://github.com/omniauth/omniauth-identity/blob/main/LICENSE.md
@@ -1898,13 +1898,13 @@
   - security
   docs_site:
   github_stars: 147
-  total_downloads: 781128
+  total_downloads: 781169
   daily_downloads: 151
-  release_downloads: 9146
+  release_downloads: 9166
   release_date: 2026/07/14
   last_commit_on: 2026/12/23
   status: active
-  last_scrape_at: '2026-12-26T13:59:22Z'
+  last_scrape_at: '2026-12-27T01:47:41Z'
   licenses:
   - MIT
   license_url: https://github.com/omniauth/omniauth-ldap/blob/main/LICENSE.md
@@ -1942,13 +1942,13 @@
   github_stars: 96
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 5039261
+  total_downloads: 5039616
   daily_downloads: 807
-  release_downloads: 125851
+  release_downloads: 125956
   release_date: 2025/06/08
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-26T13:59:26Z'
+  last_scrape_at: '2026-12-27T01:47:44Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/omniauth-openid/blob/main/LICENSE.md
@@ -2187,13 +2187,13 @@
   github_stars: 5
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 8430286
+  total_downloads: 8430753
   daily_downloads: 1292
-  release_downloads: 4101791
+  release_downloads: 4102096
   release_date: 2014/01/20
   last_commit_on: 2026/12/15
   status: active
-  last_scrape_at: '2026-12-26T13:59:29Z'
+  last_scrape_at: '2026-12-27T01:47:48Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/rack-openid/blob/master/LICENSE.md
@@ -2477,14 +2477,14 @@
   - ruby
   - shell
   docs_site:
-  github_stars: 9461
-  total_downloads: 56884254
+  github_stars: 9462
+  total_downloads: 56889612
   daily_downloads: 23491
-  release_downloads: 3816
+  release_downloads: 4130
   release_date: 2026/10/16
   last_commit_on: 2026/12/23
   status: active
-  last_scrape_at: '2026-12-26T13:59:32Z'
+  last_scrape_at: '2026-12-27T01:47:50Z'
   licenses:
   - MIT
   license_url: https://github.com/resque/resque/blob/master/LICENSE
