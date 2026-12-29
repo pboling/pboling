@@ -102,12 +102,12 @@
           "repo_url": "https://github.com/xberg-io/tree-sitter-language-pack",
           "ecosystem": "cargo",
           "role": "maintainer",
-          "total_downloads": 110145010,
-          "downloads_human": "110.1M",
+          "total_downloads": 110195379,
+          "downloads_human": "110.2M",
           "first_release_date": "2026-03-16",
           "first_commit_by_person_on": "2026-04-20",
           "metric_label": "lifetime_downloads",
-          "metric_value": "110.1M"
+          "metric_value": "110.2M"
         },
         {
           "group": "top_24",
@@ -326,7 +326,7 @@
           "repo_url": "https://github.com/rubocop-lts/rubocop-lts",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 1698178,
+          "total_downloads": 1698192,
           "downloads_human": "1.7M",
           "first_release_date": "2022-05-01",
           "first_commit_by_person_on": "2022-05-07",
@@ -342,7 +342,7 @@
           "repo_url": "https://github.com/structuredmerge/structuredmerge-ruby",
           "ecosystem": null,
           "role": "author",
-          "total_downloads": 828459,
+          "total_downloads": 828507,
           "downloads_human": "828.5k",
           "first_release_date": "2025-12-03",
           "first_commit_by_person_on": "2026-04-20",
@@ -445,12 +445,12 @@
           "repo_url": "https://github.com/kettle-dev/kettle-ndjson",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 175913,
-          "downloads_human": "175.9k",
+          "total_downloads": 176009,
+          "downloads_human": "176.0k",
           "first_release_date": "2026-07-25",
           "first_commit_by_person_on": "2026-07-25",
           "metric_label": "downloads_since_first_release",
-          "metric_value": "175.9k · 2026-07-25"
+          "metric_value": "176.0k · 2026-07-25"
         },
         {
           "group": "top_10_new",
@@ -493,7 +493,7 @@
           "repo_url": "https://github.com/galtzo-floss/runtime_groups",
           "ecosystem": "rubygems",
           "role": "author",
-          "total_downloads": 94979,
+          "total_downloads": 95019,
           "downloads_human": "95.0k",
           "first_release_date": "2026-10-15",
           "first_commit_by_person_on": "2026-10-15",
