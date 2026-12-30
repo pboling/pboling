@@ -24,13 +24,13 @@
   - ruby
   docs_site:
   github_stars: 8
-  total_downloads: 4955
+  total_downloads: 4962
   daily_downloads: 18
-  release_downloads: 242
+  release_downloads: 243
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-29T14:00:27Z'
+  last_scrape_at: '2026-12-30T18:03:46Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/active_security/blob/main/LICENSE.md
@@ -65,13 +65,13 @@
   - validation
   docs_site:
   github_stars: 3
-  total_downloads: 115663
+  total_downloads: 115671
   daily_downloads: 41
-  release_downloads: 387
+  release_downloads: 388
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:00:30Z'
+  last_scrape_at: '2026-12-30T18:03:49Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/activerecord-tablefree/blob/main/LICENSE.md
@@ -110,13 +110,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 64462
+  total_downloads: 64472
   daily_downloads: 45
-  release_downloads: 302
+  release_downloads: 303
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-29T14:00:36Z'
+  last_scrape_at: '2026-12-30T18:03:52Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/activerecord-transactionable/blob/main/LICENSE.md
@@ -149,13 +149,13 @@
   - ruby
   docs_site:
   github_stars: 10
-  total_downloads: 12703
+  total_downloads: 12718
   daily_downloads: 27
-  release_downloads: 1067
+  release_downloads: 1068
   release_date: 2026/08/09
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:00:39Z'
+  last_scrape_at: '2026-12-30T18:03:55Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/activesupport-broadcast_logger/blob/main/LICENSE.md
@@ -188,13 +188,13 @@
   - ruby
   docs_site:
   github_stars: 10
-  total_downloads: 22312
+  total_downloads: 22335
   daily_downloads: 49
-  release_downloads: 550
+  release_downloads: 552
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-29T14:00:43Z'
+  last_scrape_at: '2026-12-30T18:03:59Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/activesupport-logger/blob/main/LICENSE.md
@@ -227,13 +227,13 @@
   - ruby
   docs_site:
   github_stars: 10
-  total_downloads: 7382
+  total_downloads: 7398
   daily_downloads: 11
-  release_downloads: 368
+  release_downloads: 369
   release_date: 2026/08/09
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-29T14:00:46Z'
+  last_scrape_at: '2026-12-30T18:04:02Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/activesupport-tagged_logging/blob/main/LICENSE.md
@@ -264,13 +264,13 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 326957
+  total_downloads: 326981
   daily_downloads: 102
-  release_downloads: 265501
+  release_downloads: 265521
   release_date: 2024/09/18
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:00:49Z'
+  last_scrape_at: '2026-12-30T18:04:05Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/anonymous_active_record/blob/main/LICENSE.txt
@@ -296,8 +296,8 @@
   - type: GitHub
     url: https://github.com/apache/skywalking-eyes
     owner: apache
-    total_downloads: 4708
-    release_downloads: 1165
+    total_downloads: 4813
+    release_downloads: 1174
   tags:
   - bundler
   - ci
@@ -312,7 +312,7 @@
   release_date: 2026/09/01
   last_commit_on: 2026/12/16
   status: active
-  last_scrape_at: '2026-12-29T14:00:52Z'
+  last_scrape_at: '2026-12-30T18:04:08Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 10
@@ -354,13 +354,13 @@
   github_stars: 24
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 364313
+  total_downloads: 364452
   daily_downloads: 1797
-  release_downloads: 35810
+  release_downloads: 35919
   release_date: 2026/12/06
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-29T14:00:55Z'
+  last_scrape_at: '2026-12-30T18:04:24Z'
   licenses:
   - MIT
   license_url: https://github.com/appraisal-rb/appraisal2/blob/main/LICENSE.md
@@ -388,13 +388,13 @@
   - shell
   docs_site:
   github_stars: 16
-  total_downloads: 40588
+  total_downloads: 40591
   daily_downloads: 20
   release_downloads: 3612
   release_date: 2018/09/04
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:00:58Z'
+  last_scrape_at: '2026-12-30T18:04:27Z'
   theme: family
   family_id: miscellaneous
   family_position: 2
@@ -435,7 +435,7 @@
   release_date: 2010/06/22
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-29T14:01:01Z'
+  last_scrape_at: '2026-12-30T18:04:30Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/awesome_search/blob/main/LICENSE
@@ -467,7 +467,7 @@
   release_date:
   last_commit_on: 2026/03/20
   status: active
-  last_scrape_at: '2026-12-29T14:01:04Z'
+  last_scrape_at: '2026-12-30T18:04:33Z'
   theme: family
   family_id: miscellaneous
   family_position: 3
@@ -498,7 +498,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-29T13:58:58Z'
+  last_scrape_at: '2026-12-30T18:02:15Z'
   theme: family
   family_id: miscellaneous
   family_position: 4
@@ -529,7 +529,7 @@
   release_date:
   last_commit_on: 2021/12/07
   status: stale
-  last_scrape_at: '2026-12-29T13:59:01Z'
+  last_scrape_at: '2026-12-30T18:02:18Z'
   theme: family
   family_id: miscellaneous
   family_position: 5
@@ -559,9 +559,9 @@
   - flash
   - rails
   - ruby
-  total_downloads: 483642
+  total_downloads: 483658
   daily_downloads: 73
-  release_downloads: 194688
+  release_downloads: 194699
   adoptable: false
   archived: true
   deprecation_reason: Incompatible with modern Rails
@@ -570,7 +570,7 @@
   release_date: 2017/04/11
   last_commit_on: 2020/11/15
   status: archived
-  last_scrape_at: '2026-12-29T14:01:06Z'
+  last_scrape_at: '2026-12-30T18:04:35Z'
   licenses:
   - MIT
   license_url: https://github.com/pboling/cacheable-flash/blob/master/LICENSE
@@ -606,13 +606,13 @@
   archived: true
   docs_site:
   github_stars: 50
-  total_downloads: 101454
+  total_downloads: 101458
   daily_downloads: 31
   release_downloads: 14801
   release_date: 2013/01/22
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:09Z'
+  last_scrape_at: '2026-12-30T18:04:38Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/capistrano_mailer/blob/main/LICENSE
@@ -647,13 +647,13 @@
   archived: true
   docs_site:
   github_stars: 12
-  total_downloads: 25913
+  total_downloads: 25914
   daily_downloads: 14
   release_downloads: 6183
   release_date: 2015/11/30
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:11Z'
+  last_scrape_at: '2026-12-30T18:04:41Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/celluloid-io-pg-listener/blob/main/LICENSE.txt
@@ -684,13 +684,13 @@
   - validation
   docs_site:
   github_stars: 9
-  total_downloads: 8137
+  total_downloads: 8140
   daily_downloads: 4
-  release_downloads: 8137
+  release_downloads: 8140
   release_date: 2014/11/20
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:14Z'
+  last_scrape_at: '2026-12-30T18:04:44Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/controller_validator/blob/main/LICENSE.txt
@@ -726,13 +726,13 @@
   - ruby
   docs_site:
   github_stars: 35
-  total_downloads: 156302
+  total_downloads: 156314
   daily_downloads: 52
-  release_downloads: 6213
+  release_downloads: 6215
   release_date: 2013/11/26
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:17Z'
+  last_scrape_at: '2026-12-30T18:04:47Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/csv_pirate/blob/main/LICENSE
@@ -771,13 +771,13 @@
   github_stars: 19
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 97148
+  total_downloads: 97175
   daily_downloads: 80
-  release_downloads: 263
+  release_downloads: 270
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:01:20Z'
+  last_scrape_at: '2026-12-30T18:05:09Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/debug_logging/blob/main/LICENSE.md
@@ -814,13 +814,13 @@
   docs_site:
   github_stars: 4
   gitlab_stars: 0
-  total_downloads: 18870
+  total_downloads: 18871
   daily_downloads: 10
   release_downloads: 4661
   release_date: 2015/05/20
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:23Z'
+  last_scrape_at: '2026-12-30T18:05:12Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/destination_errors/blob/main/LICENSE.txt
@@ -860,7 +860,7 @@
   release_date: 2012/08/15
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:25Z'
+  last_scrape_at: '2026-12-30T18:05:15Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/dry_views/blob/main/LICENSE
@@ -933,13 +933,13 @@
   - ruby
   docs_site:
   github_stars: 13
-  total_downloads: 15862
+  total_downloads: 15865
   daily_downloads: 8
-  release_downloads: 7252
+  release_downloads: 7253
   release_date: 2016/06/01
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:01:28Z'
+  last_scrape_at: '2026-12-30T18:05:17Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/each_in_batches/blob/main/MIT-LICENSE
@@ -1022,13 +1022,13 @@
   - ruby
   docs_site: https://floss-funding.galtzo.com
   github_stars: 5
-  total_downloads: 912
+  total_downloads: 913
   daily_downloads: 5
-  release_downloads: 542
+  release_downloads: 543
   release_date: 2025/08/11
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:01:31Z'
+  last_scrape_at: '2026-12-30T18:05:20Z'
   licenses:
   - MIT
   license_url: https://github.com/floss-funding/floss_funding/blob/main/LICENSE.md
@@ -1109,13 +1109,13 @@
   - vcs
   docs_site:
   github_stars: 12
-  total_downloads: 236250
+  total_downloads: 236290
   daily_downloads: 1499
-  release_downloads: 31486
+  release_downloads: 31507
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:01:34Z'
+  last_scrape_at: '2026-12-30T18:05:23Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/gitmoji-regex/blob/main/LICENSE.md
@@ -1146,13 +1146,13 @@
   adoptable: true
   docs_site:
   github_stars: 10
-  total_downloads: 7854
+  total_downloads: 7855
   daily_downloads: 5
-  release_downloads: 5022
+  release_downloads: 5023
   release_date: 2014/10/18
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-29T14:01:36Z'
+  last_scrape_at: '2026-12-30T18:05:25Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/humorous_log_formatter/blob/main/LICENSE.txt
@@ -1186,13 +1186,13 @@
   archived: true
   docs_site:
   github_stars: 7
-  total_downloads: 23707
+  total_downloads: 23720
   daily_downloads: 44
-  release_downloads: 687
+  release_downloads: 694
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:01:43Z'
+  last_scrape_at: '2026-12-30T18:05:29Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/include_with_respect/blob/main/LICENSE
@@ -1220,13 +1220,13 @@
   - test
   docs_site:
   github_stars: 9
-  total_downloads: 1322
+  total_downloads: 1323
   daily_downloads: 4
-  release_downloads: 1322
+  release_downloads: 1323
   release_date: 2023/10/26
   last_commit_on: 2026/01/22
   status: active
-  last_scrape_at: '2026-12-29T14:01:46Z'
+  last_scrape_at: '2026-12-30T18:05:31Z'
   theme: family
   family_id: rspec-family
   family_position: 7
@@ -1281,13 +1281,13 @@
   github_stars: 4
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 383695
+  total_downloads: 383858
   daily_downloads: 2307
-  release_downloads: 4246
+  release_downloads: 4322
   release_date: 2026/12/15
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-29T14:01:51Z'
+  last_scrape_at: '2026-12-30T18:05:35Z'
   licenses:
   - AGPL-3.0-only
   license_url: https://github.com/kettle-dev/kettle-dev/blob/main/LICENSE.md
@@ -1328,13 +1328,13 @@
   github_stars: 11
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 117514
+  total_downloads: 117549
   daily_downloads: 921
-  release_downloads: 4818
+  release_downloads: 4822
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:01:57Z'
+  last_scrape_at: '2026-12-30T18:05:40Z'
   licenses:
   - AGPL-3.0-only
   license_url: https://github.com/kettle-dev/kettle-soup-cover/blob/main/LICENSE.md
@@ -1380,13 +1380,13 @@
   github_stars: 3
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 266357
+  total_downloads: 266453
   daily_downloads: 1805
-  release_downloads: 7188
+  release_downloads: 7263
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T14:02:03Z'
+  last_scrape_at: '2026-12-30T18:06:00Z'
   licenses:
   - AGPL-3.0-only
   - PolyForm-Small-Business-1.0.0
@@ -1420,13 +1420,13 @@
   archived: true
   docs_site:
   github_stars: 4
-  total_downloads: 13428
+  total_downloads: 13431
   daily_downloads: 9
-  release_downloads: 8169
+  release_downloads: 8171
   release_date: 2015/04/11
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T14:02:06Z'
+  last_scrape_at: '2026-12-30T18:06:03Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/letter_group/blob/main/LICENSE.txt
@@ -1462,7 +1462,7 @@
   release_date: 2026/12/06
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-29T14:02:09Z'
+  last_scrape_at: '2026-12-30T18:06:06Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/library_tree/blob/main/LICENSE.md
@@ -1497,7 +1497,7 @@
   release_date:
   last_commit_on: 2026/12/28
   status: active
-  last_scrape_at: '2026-12-29T14:02:12Z'
+  last_scrape_at: '2026-12-30T18:06:10Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/logos/blob/main/LICENSE.txt
@@ -1539,7 +1539,7 @@
   release_date: 2025/06/01
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-29T21:33:28Z'
+  last_scrape_at: '2026-12-30T18:06:21Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/masq2/blob/main/LICENSE.md
@@ -1579,13 +1579,13 @@
   github_stars: 11
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 982
+  total_downloads: 983
   daily_downloads: 3
-  release_downloads: 982
+  release_downloads: 983
   release_date: 2025/04/04
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-29T21:33:38Z'
+  last_scrape_at: '2026-12-30T18:06:37Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-openid/masq2/blob/main/LICENSE.md
@@ -1616,13 +1616,13 @@
   - serialization
   docs_site:
   github_stars: 8
-  total_downloads: 13154
+  total_downloads: 13157
   daily_downloads: 40
-  release_downloads: 411
+  release_downloads: 412
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T21:33:41Z'
+  last_scrape_at: '2026-12-30T18:06:40Z'
   theme: family
   family_id: active-record
   family_position: 13
@@ -2143,13 +2143,13 @@
   archived: true
   docs_site:
   github_stars: 151
-  total_downloads: 138304
+  total_downloads: 138314
   daily_downloads: 49
   release_downloads: 23229
   release_date: 2015/11/29
   last_commit_on: 2016/04/27
   status: stale
-  last_scrape_at: '2026-12-29T13:59:03Z'
+  last_scrape_at: '2026-12-30T18:02:21Z'
   licenses:
   - MIT
   license_url: https://github.com/pboling/rack-insight/blob/master/LICENSE
@@ -2271,13 +2271,13 @@
   archived: true
   docs_site:
   github_stars: 13
-  total_downloads: 38560
+  total_downloads: 38561
   daily_downloads: 10
   release_downloads: 28113
   release_date: 2015/04/13
   last_commit_on: 2025/08/13
   status: stale
-  last_scrape_at: '2026-12-29T13:59:06Z'
+  last_scrape_at: '2026-12-30T18:02:24Z'
   licenses:
   - MIT
   owner: true
@@ -2360,7 +2360,7 @@
   release_date: 2015/06/21
   last_commit_on: 2025/08/13
   status: stale
-  last_scrape_at: '2026-12-29T13:59:08Z'
+  last_scrape_at: '2026-12-30T18:02:26Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/react-rails-benchmark_renderer/blob/main/LICENSE.txt
@@ -2391,13 +2391,13 @@
   archived: true
   docs_site:
   github_stars: 159
-  total_downloads: 69587
+  total_downloads: 69595
   daily_downloads: 20
-  release_downloads: 38336
+  release_downloads: 38342
   release_date: 2011/08/14
   last_commit_on: 2013/03/27
   status: stale
-  last_scrape_at: '2026-12-29T13:59:11Z'
+  last_scrape_at: '2026-12-30T18:02:29Z'
   licenses:
   - MIT
   license_url: https://github.com/tylerhunt/remit/blob/master/LICENSE
@@ -2744,13 +2744,13 @@
   github_stars: 9
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 616347
+  total_downloads: 616386
   daily_downloads: 1221
-  release_downloads: 503258
+  release_downloads: 503294
   release_date: 2024/06/23
   last_commit_on: 2026/01/17
   status: active
-  last_scrape_at: '2026-12-29T19:11:33Z'
+  last_scrape_at: '2026-12-30T15:26:27Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-block_is_expected/blob/main/LICENSE.txt
@@ -2838,13 +2838,13 @@
   github_stars: 17
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 630374
+  total_downloads: 630501
   daily_downloads: 1724
-  release_downloads: 8968
+  release_downloads: 9058
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T19:11:37Z'
+  last_scrape_at: '2026-12-30T15:26:50Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/rspec-stubbed_env/blob/main/LICENSE.md
@@ -3448,13 +3448,13 @@
   github_stars: 12
   gitlab_stars: 0
   codeberg_stars: 1
-  total_downloads: 13904381
+  total_downloads: 13904611
   daily_downloads: 2090
-  release_downloads: 6950203
+  release_downloads: 6950357
   release_date: 2019/10/16
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-29T19:11:41Z'
+  last_scrape_at: '2026-12-30T15:26:54Z'
   licenses:
   - Ruby
   - Apache Software License 2.0
@@ -3542,13 +3542,13 @@
   github_stars: 174
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 2863058
+  total_downloads: 2863280
   daily_downloads: 1472
-  release_downloads: 2062
+  release_downloads: 2076
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T19:11:44Z'
+  last_scrape_at: '2026-12-30T15:27:04Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/sanitize_email/blob/main/LICENSE.md
@@ -3660,13 +3660,13 @@
   - service-objects
   docs_site:
   github_stars: 11
-  total_downloads: 18150
+  total_downloads: 18160
   daily_downloads: 9
-  release_downloads: 15134
+  release_downloads: 15144
   release_date: 2022/07/03
   last_commit_on: 2025/08/13
   status: stale
-  last_scrape_at: '2026-12-29T13:59:14Z'
+  last_scrape_at: '2026-12-30T18:02:31Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/service_actor-promptable/blob/main/LICENSE.txt
@@ -3873,13 +3873,13 @@
   github_stars: 19
   gitlab_stars: 2
   codeberg_stars: 2
-  total_downloads: 145383751
+  total_downloads: 145410392
   daily_downloads: 143997
-  release_downloads: 282253
+  release_downloads: 287193
   release_date: 2026/12/16
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-29T19:11:48Z'
+  last_scrape_at: '2026-12-30T15:27:13Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/snaky_hash/blob/main/LICENSE.md
@@ -3996,13 +3996,13 @@
   github_stars: 6
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 446526
+  total_downloads: 446591
   daily_downloads: 973
-  release_downloads: 49413
+  release_downloads: 49467
   release_date: 2026/10/22
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-29T19:11:52Z'
+  last_scrape_at: '2026-12-30T15:27:17Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/standard-rubocop-lts/blob/main/LICENSE.md
@@ -4176,13 +4176,13 @@
   archived: true
   docs_site:
   github_stars: 64
-  total_downloads: 102203
+  total_downloads: 102220
   daily_downloads: 41
   release_downloads: 4775
   release_date: 2014/01/19
   last_commit_on: 2014/01/19
   status: stale
-  last_scrape_at: '2026-12-29T13:59:16Z'
+  last_scrape_at: '2026-12-30T18:02:34Z'
   licenses:
   - MIT
   license_url: https://github.com/pboling/super_exception_notifier/blob/master/LICENSE
@@ -4309,13 +4309,13 @@
   github_stars: 22
   gitlab_stars: 1
   codeberg_stars: 0
-  total_downloads: 160888419
+  total_downloads: 160919838
   daily_downloads: 150287
-  release_downloads: 313865
+  release_downloads: 319983
   release_date: 2026/12/16
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-29T19:11:55Z'
+  last_scrape_at: '2026-12-30T15:27:21Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/version_gem/blob/main/LICENSE.md
@@ -6661,14 +6661,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-ndjson/0.1.3
-  total_downloads: 176947
+  total_downloads: 177116
   daily_downloads: 1861
-  release_downloads: 7362
+  release_downloads: 7479
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-29T13:58:45Z'
+  last_scrape_at: '2026-12-30T18:02:02Z'
   licenses:
   - MIT
   license_url: https://github.com/kettle-dev/kettle-ndjson/blob/main/LICENSE.md
@@ -8458,15 +8458,15 @@
   docs_site: https://www.rubydoc.info/gems/kettle-changelog/1.0.13
   licenses:
   - AGPL-3.0-only
-  total_downloads: 62261
+  total_downloads: 62272
   daily_downloads: 880
-  release_downloads: 4979
+  release_downloads: 4984
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/24
   status: active
   license_url: https://github.com/kettle-dev/kettle-changelog/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:39Z'
+  last_scrape_at: '2026-12-30T18:01:56Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 11
@@ -8497,7 +8497,7 @@
   docs_site: https://www.rubydoc.info/gems/kettle-paths/0.1.1
   licenses:
   - MIT
-  total_downloads: 3680
+  total_downloads: 3682
   daily_downloads: 79
   release_downloads: 186
   release_date: 2026/12/15
@@ -8505,7 +8505,7 @@
   last_commit_on: 2026/12/24
   status: active
   license_url: https://github.com/kettle-dev/kettle-paths/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:42Z'
+  last_scrape_at: '2026-12-30T18:01:59Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 13
@@ -8535,15 +8535,15 @@
   docs_site: https://www.rubydoc.info/gems/runtime_groups/0.1.3
   licenses:
   - MIT
-  total_downloads: 95904
+  total_downloads: 96001
   daily_downloads: 1538
-  release_downloads: 34215
+  release_downloads: 34310
   release_date: 2026/12/06
   github_stars: 2
   last_commit_on: 2026/12/25
   status: active
   license_url: https://github.com/galtzo-floss/runtime_groups/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:48Z'
+  last_scrape_at: '2026-12-30T18:02:05Z'
   theme: family
   family_id: kettle-dev-family
   family_position: 14
@@ -8577,12 +8577,12 @@
   family_id: kettle-dev-family
   family_position: 15
   github_stars: 3
-  total_downloads: 35453
+  total_downloads: 35461
   daily_downloads: 806
-  release_downloads: 4898
+  release_downloads: 4902
   release_date: 2026/12/15
   last_commit_on: 2026/12/24
-  last_scrape_at: '2026-12-29T21:33:34Z'
+  last_scrape_at: '2026-12-30T18:06:27Z'
 - name: ast-crispr-toml
   description: "\U0001F9EC TOML table and dotted-key-path selectors and edit helpers
     for ast-crispr, backed by toml-merge."
@@ -8604,15 +8604,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-toml/7.1.15
   licenses:
   - MIT
-  total_downloads: 16731
+  total_downloads: 16738
   daily_downloads: 275
-  release_downloads: 345
+  release_downloads: 347
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/30
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:50Z'
+  last_scrape_at: '2026-12-30T18:02:08Z'
   theme: family
   family_id: smorg-rb
   family_position: 29
@@ -8639,15 +8639,15 @@
   docs_site: https://www.rubydoc.info/gems/config-merge/7.1.15
   licenses:
   - MIT
-  total_downloads: 4087
+  total_downloads: 4092
   daily_downloads: 94
   release_downloads: 175
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/30
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:53Z'
+  last_scrape_at: '2026-12-30T18:02:10Z'
   theme: family
   family_id: smorg-rb
   family_position: 32
@@ -8673,15 +8673,15 @@
   docs_site: https://www.rubydoc.info/gems/ast-crispr-yaml-psych/7.1.15
   licenses:
   - MIT
-  total_downloads: 4503
+  total_downloads: 4512
   daily_downloads: 105
-  release_downloads: 330
+  release_downloads: 332
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/30
   status: active
   license_url: https://github.com/structuredmerge/structuredmerge-ruby/blob/main/LICENSE.md
-  last_scrape_at: '2026-12-29T13:58:55Z'
+  last_scrape_at: '2026-12-30T18:02:13Z'
   theme: family
   family_id: smorg-rb
   family_position: 30
@@ -8700,8 +8700,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/alef
     owner: xberg-io
-    total_downloads: 49732
-    release_downloads: 39
+    total_downloads: 49925
+    release_downloads: 126
   tags:
   - bindings
   - codegen
@@ -8709,17 +8709,17 @@
   funding_sites: []
   docs_site:
   status: active
-  github_stars: 103
+  github_stars: 104
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/alef/blob/main/LICENSE
-  total_downloads: 14012
+  total_downloads: 14014
   daily_downloads: 38
   release_downloads: 3
   downloads_basis: lifetime
   release_date: 2026/12/29
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T13:59:28Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:02:47Z'
   first_commit_by_person: https://github.com/xberg-io/alef/commit/166e0daad4d0078235f4ccf8c82f95fde3e8b938
   first_commit_by_person_on: 2026/07/21
   owner: false
@@ -8738,8 +8738,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14896414
-    release_downloads: 13977
+    total_downloads: 14976434
+    release_downloads: 19662
   tags:
   - parsing
   - rust
@@ -8751,13 +8751,13 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 450680
-  daily_downloads: 2969
-  release_downloads: 899
+  total_downloads: 452228
+  daily_downloads: 2976
+  release_downloads: 1288
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T19:12:03Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T15:27:32Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8776,8 +8776,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870105
-    release_downloads: 12297
+    total_downloads: 14988853
+    release_downloads: 20591
   tags:
   - cli
   - rust
@@ -8789,13 +8789,13 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 3280
+  total_downloads: 3281
   daily_downloads: 8
-  release_downloads: 5
+  release_downloads: 6
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T13:59:37Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:02:55Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8850,8 +8850,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870105
-    release_downloads: 12297
+    total_downloads: 14988853
+    release_downloads: 20591
   tags:
   - javascript
   - parsing
@@ -8863,12 +8863,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 108413
-  daily_downloads: 1533
+  total_downloads: 109797
+  daily_downloads: 1543
   downloads_basis: 18mo
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T13:59:45Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:04Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8887,8 +8887,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870105
-    release_downloads: 12297
+    total_downloads: 14988853
+    release_downloads: 20591
   tags:
   - parsing
   - tree-sitter
@@ -8900,12 +8900,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 16665
+  total_downloads: 16716
   daily_downloads: 126
   downloads_basis: 18mo
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T13:59:54Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:13Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8934,13 +8934,13 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 273418
+  total_downloads: 273741
   daily_downloads: 2418
-  release_downloads: 203
+  release_downloads: 206
   minimum_version: '3.3'
   release_date: 2026/12/12
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T13:59:57Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:16Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8959,8 +8959,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870105
-    release_downloads: 12297
+    total_downloads: 14988864
+    release_downloads: 20591
   tags:
   - elixir
   - parsing
@@ -8972,12 +8972,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 16749
+  total_downloads: 16766
   daily_downloads: 95
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T14:00:06Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:25Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -8995,8 +8995,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870133
-    release_downloads: 12297
+    total_downloads: 14988875
+    release_downloads: 20591
   tags:
   - parsing
   - php
@@ -9008,12 +9008,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 23
+  total_downloads: 27
   daily_downloads: 0
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T14:00:15Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:34Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -9031,8 +9031,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14870235
-    release_downloads: 12297
+    total_downloads: 14988876
+    release_downloads: 20591
   tags:
   - csharp
   - parsing
@@ -9044,11 +9044,11 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 16622
+  total_downloads: 16681
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/29
-  last_scrape_at: '2026-12-29T14:00:23Z'
+  last_commit_on: 2026/12/30
+  last_scrape_at: '2026-12-30T18:03:43Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
@@ -9464,7 +9464,7 @@
   release_date:
   last_commit_on: 2026/11/27
   status: active
-  last_scrape_at: '2026-12-29T21:33:31Z'
+  last_scrape_at: '2026-12-30T18:06:24Z'
   owner: true
   first_commit_by_person: https://github.com/pboling/galtzo-os/commit/4afe2c1e2d749159b4adaf84ad01b7441caefc2b
   first_commit_by_person_on: 2025/08/04
