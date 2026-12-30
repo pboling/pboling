@@ -891,13 +891,13 @@
   - ruby
   docs_site:
   github_stars: 612
-  total_downloads: 14097820
+  total_downloads: 14101856
   daily_downloads: 10336
-  release_downloads: 43418
+  release_downloads: 44973
   release_date: 2026/11/30
   last_commit_on: 2026/11/30
   status: active
-  last_scrape_at: '2026-12-29T03:44:47Z'
+  last_scrape_at: '2026-12-30T00:36:53Z'
   theme: family
   family_id: rails-family
   family_position: 1
@@ -983,13 +983,13 @@
   github_stars: 509
   gitlab_stars: 0
   codeberg_stars: 0
-  total_downloads: 7317023
+  total_downloads: 7320782
   daily_downloads: 7507
-  release_downloads: 8370
+  release_downloads: 8559
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T03:44:51Z'
+  last_scrape_at: '2026-12-30T00:36:58Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/flag_shih_tzu/blob/main/LICENSE
@@ -1068,13 +1068,13 @@
   - ruby
   docs_site:
   github_stars: 94
-  total_downloads: 3011199
+  total_downloads: 3012065
   daily_downloads: 905
-  release_downloads: 14920
+  release_downloads: 15678
   release_date: 2026/12/06
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-29T03:44:54Z'
+  last_scrape_at: '2026-12-30T00:37:02Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/gem_bench/blob/main/LICENSE.md
@@ -2018,13 +2018,13 @@
   - test
   docs_site:
   github_stars: 167
-  total_downloads: 499812683
+  total_downloads: 499967615
   daily_downloads: 263917
-  release_downloads: 318145975
+  release_downloads: 318296186
   release_date: 2021/11/07
   last_commit_on: 2025/06/08
   status: stale
-  last_scrape_at: '2026-12-29T03:44:42Z'
+  last_scrape_at: '2026-12-30T00:36:46Z'
   theme: family
   family_id: miscellaneous
   family_position: 11
@@ -2521,13 +2521,13 @@
   adoptable: false
   docs_site:
   github_stars: 6
-  total_downloads: 358917
+  total_downloads: 359094
   daily_downloads: 596
-  release_downloads: 931
+  release_downloads: 943
   release_date: 2026/08/27
   last_commit_on: 2026/11/28
   status: active
-  last_scrape_at: '2026-12-28T23:02:07Z'
+  last_scrape_at: '2026-12-30T02:16:02Z'
   licenses:
   - MIT
   license_url: https://github.com/resque/resque-lonely_job/blob/main/LICENSE.md
@@ -3581,13 +3581,13 @@
   - ruby
   docs_site:
   github_stars: 382
-  total_downloads: 1793392
+  total_downloads: 1793858
   daily_downloads: 572
-  release_downloads: 1401163
+  release_downloads: 1401615
   release_date: 2017/08/01
   last_commit_on: 2025/08/18
   status: stale
-  last_scrape_at: '2026-12-29T03:44:44Z'
+  last_scrape_at: '2026-12-30T00:36:50Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/seed_migration/blob/main/LICENSE.txt
@@ -4943,14 +4943,14 @@
   - structuredmerge
   - templating
   docs_site: https://www.rubydoc.info/gems/prism-merge/2.0.4
-  total_downloads: 35606
+  total_downloads: 35636
   daily_downloads: 389
-  release_downloads: 428
+  release_downloads: 433
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:00:39Z'
+  last_scrape_at: '2026-12-30T02:14:56Z'
   theme: family
   family_id: smorg-rb
   family_position: 16
@@ -4983,14 +4983,14 @@
   - templating
   - yaml
   docs_site: https://www.rubydoc.info/gems/psych-merge/1.0.0
-  total_downloads: 29524
+  total_downloads: 29557
   daily_downloads: 357
-  release_downloads: 428
+  release_downloads: 436
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:00:42Z'
+  last_scrape_at: '2026-12-30T02:14:59Z'
   theme: family
   family_id: smorg-rb
   family_position: 17
@@ -5025,14 +5025,14 @@
   - templating
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/rbs-merge/2.0.0
-  total_downloads: 31406
+  total_downloads: 31436
   daily_downloads: 357
-  release_downloads: 428
+  release_downloads: 435
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:00:46Z'
+  last_scrape_at: '2026-12-30T02:15:01Z'
   theme: family
   family_id: smorg-rb
   family_position: 18
@@ -5068,14 +5068,14 @@
   - toml
   - tree-sitter
   docs_site: https://www.rubydoc.info/gems/toml-merge/2.0.1
-  total_downloads: 35997
+  total_downloads: 36025
   daily_downloads: 363
-  release_downloads: 417
+  release_downloads: 422
   release_date: 2026/12/14
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:00:49Z'
+  last_scrape_at: '2026-12-30T02:15:03Z'
   theme: family
   family_id: smorg-rb
   family_position: 21
@@ -5092,7 +5092,7 @@
   - type: GitHub
     url: https://github.com/contriboss/ore-light
     owner: contriboss
-    total_downloads: 1645
+    total_downloads: 1648
     release_downloads: 274
   description: Lean, Bundler-compatible gem manager written in Go
   description_source: site
@@ -5110,7 +5110,7 @@
   first_commit_by_person_on: 2026/01/19
   funding_sites: []
   release_date: 2026/02/17
-  last_scrape_at: '2026-12-28T23:00:53Z'
+  last_scrape_at: '2026-12-30T02:15:06Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 6
@@ -5142,7 +5142,7 @@
   first_commit_by_person_on: 2026/02/08
   funding_sites: []
   release_date: 2026/02/16
-  last_scrape_at: '2026-12-28T23:00:57Z'
+  last_scrape_at: '2026-12-30T02:15:09Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 8
@@ -5172,16 +5172,16 @@
   - sbom
   funding_sites: []
   docs_site: https://www.rubydoc.info/gems/cyclonedx-ruby/1.1.0
-  total_downloads: 305235
+  total_downloads: 305641
   daily_downloads: 700
-  release_downloads: 305235
+  release_downloads: 305641
   release_date: 2019/07/13
   github_stars: 37
   last_commit_on: 2026/07/23
   status: active
   first_commit_by_person: https://github.com/CycloneDX/cyclonedx-ruby-gem/commit/6a174b8a9248c6eb29d90bd2e5f100f7213f2cd5
   first_commit_by_person_on: 2025/10/26
-  last_scrape_at: '2026-12-28T23:01:01Z'
+  last_scrape_at: '2026-12-30T02:15:12Z'
   theme: family
   family_id: rubygems-bundler-family
   family_position: 2
@@ -5210,9 +5210,9 @@
   - rust
   funding_sites: []
   docs_site:
-  total_downloads: 8650158
-  daily_downloads: 17802
-  release_downloads: 960868
+  total_downloads: 8674999
+  daily_downloads: 17580
+  release_downloads: 981625
   release_date: 2026/08/21
   github_stars: 322
   last_commit_on: 2026/12/07
@@ -5222,7 +5222,7 @@
   theme: family
   family_id: ast-merge
   family_position: 17
-  last_scrape_at: '2026-12-28T23:01:05Z'
+  last_scrape_at: '2026-12-30T02:15:16Z'
   licenses:
   - MIT OR Apache-2.0
   license_url: https://github.com/oxidize-rb/rb-sys/blob/main/LICENSE-APACHE
@@ -5246,9 +5246,9 @@
   - rust
   funding_sites: []
   docs_site:
-  total_downloads: 39230359
+  total_downloads: 39254034
   daily_downloads: 27860
-  release_downloads: 1418299
+  release_downloads: 1435901
   release_date: 2026/08/21
   github_stars: 322
   last_commit_on: 2026/12/07
@@ -5258,7 +5258,7 @@
   theme: family
   family_id: ast-merge
   family_position: 18
-  last_scrape_at: '2026-12-28T23:01:08Z'
+  last_scrape_at: '2026-12-30T02:15:18Z'
   licenses:
   - MIT
   - Apache-2.0
@@ -5287,19 +5287,19 @@
   - rust
   funding_sites: []
   docs_site:
-  total_downloads: 7767328
-  daily_downloads: 17652
-  release_downloads: 5127
+  total_downloads: 7792445
+  daily_downloads: 17473
+  release_downloads: 14284
   release_date: 2026/12/28
   github_stars: 933
-  last_commit_on: 2026/12/27
+  last_commit_on: 2026/12/29
   status: active
   first_commit_by_person: https://github.com/matsadler/magnus/commit/3d15dc8ec4d669002dea2295e89df947dd477058
   first_commit_by_person_on: 2026/01/30
   theme: family
   family_id: ast-merge
   family_position: 16
-  last_scrape_at: '2026-12-28T23:01:12Z'
+  last_scrape_at: '2026-12-30T02:15:21Z'
   licenses:
   - MIT
   license_url: https://github.com/matsadler/magnus/blob/main/LICENSE
@@ -5344,7 +5344,7 @@
   theme: family
   family_id: rubygems-bundler-family
   family_position: 9
-  last_scrape_at: '2026-12-28T23:01:16Z'
+  last_scrape_at: '2026-12-30T02:15:24Z'
   licenses:
   - MIT
   license_url: https://github.com/appraisal-rb/setup-ruby-flash/blob/main/LICENSE.txt
@@ -5368,9 +5368,9 @@
   - tree-sitter
   funding_sites: []
   docs_site:
-  total_downloads: 1600
+  total_downloads: 1601
   daily_downloads: 5
-  release_downloads: 795
+  release_downloads: 796
   release_date: 2026/02/16
   github_stars: 11
   last_commit_on: 2026/02/16
@@ -5380,7 +5380,7 @@
   theme: family
   family_id: ast-merge
   family_position: 15
-  last_scrape_at: '2026-12-28T23:01:19Z'
+  last_scrape_at: '2026-12-30T02:15:26Z'
   licenses:
   - MIT
   license_url: https://github.com/joker1007/tree_stump/blob/main/LICENSE
@@ -5404,9 +5404,9 @@
   - tree-sitter
   funding_sites: []
   docs_site: https://faveod.github.io/ruby-tree-sitter/
-  total_downloads: 225057
+  total_downloads: 225184
   daily_downloads: 326
-  release_downloads: 823
+  release_downloads: 827
   release_date: 2026/04/30
   github_stars: 76
   last_commit_on: 2026/04/30
@@ -5416,7 +5416,7 @@
   theme: family
   family_id: ast-merge
   family_position: 19
-  last_scrape_at: '2026-12-28T23:01:22Z'
+  last_scrape_at: '2026-12-30T02:15:28Z'
   licenses:
   - MIT
   license_url: https://github.com/Faveod/ruby-tree-sitter/blob/master/LICENSE
@@ -5440,16 +5440,16 @@
   - serialization
   funding_sites: []
   docs_site: https://www.mongodb.com/docs/ruby-driver/current/tutorials/bson-v4/
-  total_downloads: 122238990
+  total_downloads: 122265785
   daily_downloads: 36657
-  release_downloads: 300244
+  release_downloads: 312056
   release_date: 2026/11/25
   github_stars: 81
   last_commit_on: 2026/12/21
   status: active
   first_commit_by_person: https://github.com/mongodb/bson-ruby/commit/ddbfce8c9b71470f61b68f0730102e1db4a965f8
   first_commit_by_person_on: 2025/06/02
-  last_scrape_at: '2026-12-28T23:01:25Z'
+  last_scrape_at: '2026-12-30T02:15:31Z'
   theme: family
   family_id: miscellaneous
   family_position: 6
@@ -5476,16 +5476,16 @@
   - xml
   funding_sites: []
   docs_site:
-  total_downloads: 895073723
+  total_downloads: 895547961
   daily_downloads: 706373
-  release_downloads: 896799
+  release_downloads: 1072321
   release_date: 2026/12/15
   github_stars: 182
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
   first_commit_by_person: https://github.com/ruby/rexml/commit/ec410a0d5e5e5daddca82fd1455824219403f676
   first_commit_by_person_on: 2025/07/09
-  last_scrape_at: '2026-12-28T23:01:29Z'
+  last_scrape_at: '2026-12-30T02:15:33Z'
   theme: family
   family_id: miscellaneous
   family_position: 1
@@ -5511,19 +5511,19 @@
   - ruby
   funding_sites: []
   docs_site:
-  total_downloads: 4127954913
+  total_downloads: 4130283787
   daily_downloads: 3811161
-  release_downloads: 677305
+  release_downloads: 794231
   release_date: 2026/12/09
   github_stars: 4007
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
   first_commit_by_person: https://github.com/ruby/rubygems/commit/4c2c259ed307633186534440457bb0f46fc01108
   first_commit_by_person_on: 2023/09/14
   theme: family
   family_id: rubygems-bundler-family
   family_position: 4
-  last_scrape_at: '2026-12-28T23:01:33Z'
+  last_scrape_at: '2026-12-30T02:15:36Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby/rubygems/blob/master/LICENSE.txt
@@ -5546,16 +5546,16 @@
   - ruby
   funding_sites: []
   docs_site: https://www.rubydoc.info/gems/hashie
-  total_downloads: 515503718
+  total_downloads: 515681039
   daily_downloads: 259641
-  release_downloads: 241182
+  release_downloads: 259622
   release_date: 2026/11/11
-  github_stars: 3038
-  last_commit_on: 2026/12/28
+  github_stars: 3039
+  last_commit_on: 2026/12/29
   status: active
   first_commit_by_person: https://github.com/hashie/hashie/commit/a44dd9a2687055d0074f8e71f1c50e3096ee846b
   first_commit_by_person_on: 2015/10/19
-  last_scrape_at: '2026-12-28T23:01:36Z'
+  last_scrape_at: '2026-12-30T02:15:38Z'
   theme: family
   family_id: miscellaneous
   family_position: 8
@@ -5583,16 +5583,16 @@
   - ruby
   funding_sites: []
   docs_site: https://api.rubyonrails.org/v8.1.2/
-  total_downloads: 838621047
+  total_downloads: 838943422
   daily_downloads: 469278
-  release_downloads: 12580955
+  release_downloads: 12740150
   release_date: 2026/11/04
-  github_stars: 59299
-  last_commit_on: 2026/12/28
+  github_stars: 59298
+  last_commit_on: 2026/12/30
   status: active
   first_commit_by_person: https://github.com/rails/rails/commit/40143bf9d032fbc0081384f00edb5ca1d600068f
   first_commit_by_person_on: 2023/02/23
-  last_scrape_at: '2026-12-28T23:01:39Z'
+  last_scrape_at: '2026-12-30T02:15:41Z'
   theme: family
   family_id: rails-family
   family_position: 3
@@ -5610,8 +5610,8 @@
   - type: GitHub
     url: https://github.com/spinel-coop/rv/
     owner: spinel-coop
-    total_downloads: 261565
-    release_downloads: 45448
+    total_downloads: 262548
+    release_downloads: 46302
   description: "\U0001F48E\U0001F4A8 Extremely fast Ruby version and gem manager"
   description_source: site
   minimum_version: '1.93'
@@ -5626,15 +5626,15 @@
   daily_downloads:
   release_downloads:
   release_date: 2026/10/21
-  github_stars: 1825
-  last_commit_on: 2026/12/26
+  github_stars: 1826
+  last_commit_on: 2026/12/29
   status: active
   first_commit_by_person: https://github.com/spinel-coop/rv/commit/fb840bf830986170df2bbe9b51b5d7774770cf67
   first_commit_by_person_on: 2026/01/21
   theme: family
   family_id: rubygems-bundler-family
   family_position: 1
-  last_scrape_at: '2026-12-28T23:01:43Z'
+  last_scrape_at: '2026-12-30T02:15:43Z'
   licenses:
   - Apache-2.0
   license_url: https://github.com/spinel-coop/rv/blob/main/LICENSE-APACHE
@@ -5676,7 +5676,7 @@
   status: active
   licenses:
   - MIT
-  last_scrape_at: '2026-12-28T23:01:44Z'
+  last_scrape_at: '2026-12-30T02:15:45Z'
 - name: nomono
   description: 1️⃣ Provides nomono_gems and eval_nomono_gems to standardize local
     multi-repo dependency wiring in Gemfiles.
@@ -5699,14 +5699,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/nomono/1.1.1
-  total_downloads: 63175
+  total_downloads: 63980
   daily_downloads: 924
-  release_downloads: 3874
+  release_downloads: 4621
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-28T23:01:48Z'
+  last_scrape_at: '2026-12-30T02:15:48Z'
   licenses:
   - AGPL-3.0-only
   license_url: https://github.com/kettle-dev/nomono/blob/main/LICENSE.md
@@ -5731,14 +5731,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/ast-template/7.0.0
-  total_downloads: 22758
+  total_downloads: 22776
   daily_downloads: 362
-  release_downloads: 445
+  release_downloads: 450
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:01:51Z'
+  last_scrape_at: '2026-12-30T02:15:50Z'
   theme: family
   family_id: smorg-rb
   family_position: 2
@@ -5766,14 +5766,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/plain-merge/7.0.0
-  total_downloads: 28227
+  total_downloads: 28257
   daily_downloads: 355
-  release_downloads: 414
+  release_downloads: 419
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:01:54Z'
+  last_scrape_at: '2026-12-30T02:15:52Z'
   theme: family
   family_id: smorg-rb
   family_position: 15
@@ -5803,12 +5803,12 @@
   docs_site: https://www.rubydoc.info/gems/yaml-merge/7.0.0
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  total_downloads: 33052
+  total_downloads: 33089
   daily_downloads: 358
-  release_downloads: 437
-  last_scrape_at: '2026-12-28T23:01:57Z'
+  release_downloads: 442
+  last_scrape_at: '2026-12-30T02:15:55Z'
   theme: family
   family_id: smorg-rb
   family_position: 24
@@ -5835,14 +5835,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/ruby-merge/7.0.0
-  total_downloads: 32329
+  total_downloads: 32357
   daily_downloads: 357
-  release_downloads: 417
+  release_downloads: 421
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:00Z'
+  last_scrape_at: '2026-12-30T02:15:57Z'
   theme: family
   family_id: smorg-rb
   family_position: 19
@@ -5870,14 +5870,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/go-merge/7.0.0
-  total_downloads: 8220
+  total_downloads: 8237
   daily_downloads: 125
-  release_downloads: 162
+  release_downloads: 167
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:03Z'
+  last_scrape_at: '2026-12-30T02:15:59Z'
   theme: family
   family_id: smorg-rb
   family_position: 8
@@ -5905,14 +5905,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/rust-merge/7.0.0
-  total_downloads: 8232
+  total_downloads: 8252
   daily_downloads: 127
-  release_downloads: 171
+  release_downloads: 175
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:10Z'
+  last_scrape_at: '2026-12-30T02:16:05Z'
   theme: family
   family_id: smorg-rb
   family_position: 20
@@ -5940,14 +5940,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/typescript-merge/7.0.0
-  total_downloads: 8478
+  total_downloads: 8497
   daily_downloads: 128
-  release_downloads: 168
+  release_downloads: 171
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:14Z'
+  last_scrape_at: '2026-12-30T02:16:07Z'
   theme: family
   family_id: smorg-rb
   family_position: 23
@@ -5975,14 +5975,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/binary-merge/7.0.0
-  total_downloads: 8125
+  total_downloads: 8143
   daily_downloads: 119
-  release_downloads: 177
+  release_downloads: 182
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:17Z'
+  last_scrape_at: '2026-12-30T02:16:09Z'
   theme: family
   family_id: smorg-rb
   family_position: 4
@@ -6010,14 +6010,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/zip-merge/7.0.0
-  total_downloads: 8128
+  total_downloads: 8147
   daily_downloads: 120
-  release_downloads: 169
+  release_downloads: 172
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:20Z'
+  last_scrape_at: '2026-12-30T02:16:12Z'
   theme: family
   family_id: smorg-rb
   family_position: 25
@@ -6044,14 +6044,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/citrus-toml-merge/7.0.0
-  total_downloads: 28276
+  total_downloads: 28307
   daily_downloads: 352
-  release_downloads: 422
+  release_downloads: 429
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:23Z'
+  last_scrape_at: '2026-12-30T02:16:14Z'
   theme: family
   family_id: smorg-rb
   family_position: 5
@@ -6079,14 +6079,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/parslet-toml-merge/7.0.0
-  total_downloads: 8129
+  total_downloads: 8147
   daily_downloads: 119
-  release_downloads: 177
+  release_downloads: 180
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:27Z'
+  last_scrape_at: '2026-12-30T02:16:16Z'
   theme: family
   family_id: smorg-rb
   family_position: 14
@@ -6114,14 +6114,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/kramdown-merge/7.0.0
-  total_downloads: 13501
+  total_downloads: 13521
   daily_downloads: 118
-  release_downloads: 167
+  release_downloads: 171
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:30Z'
+  last_scrape_at: '2026-12-30T02:16:18Z'
   theme: family
   family_id: smorg-rb
   family_position: 11
@@ -6151,14 +6151,14 @@
   - ruby
   - structuredmerge
   docs_site: https://www.rubydoc.info/gems/kettle-jem/7.0.0
-  total_downloads: 45530
+  total_downloads: 45575
   daily_downloads: 391
-  release_downloads: 409
+  release_downloads: 417
   release_date: 2026/12/17
   github_stars: 21
-  last_commit_on: 2026/12/28
+  last_commit_on: 2026/12/29
   status: active
-  last_scrape_at: '2026-12-28T23:02:33Z'
+  last_scrape_at: '2026-12-30T02:16:21Z'
   theme: family
   family_id: smorg-rb
   family_position: 10
@@ -6189,14 +6189,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/auth-sanitizer/0.2.3
-  total_downloads: 24599009
+  total_downloads: 24666956
   daily_downloads: 118971
-  release_downloads: 225928
+  release_downloads: 242432
   release_date: 2026/12/16
   github_stars: 15
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-29T03:44:36Z'
+  last_scrape_at: '2026-12-30T00:36:39Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/auth-sanitizer/blob/main/LICENSE.md
@@ -6264,14 +6264,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/yard-timekeeper/0.2.4
-  total_downloads: 48370
+  total_downloads: 49142
   daily_downloads: 738
-  release_downloads: 15253
+  release_downloads: 15984
   release_date: 2026/12/06
   github_stars: 4
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-28T23:02:37Z'
+  last_scrape_at: '2026-12-30T02:16:24Z'
   licenses:
   - MIT
   license_url: https://github.com/galtzo-floss/yard-timekeeper/blob/main/LICENSE.md
@@ -6299,14 +6299,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-drift/1.0.8
-  total_downloads: 45454
+  total_downloads: 46202
   daily_downloads: 702
-  release_downloads: 3962
+  release_downloads: 4701
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/24
   status: active
-  last_scrape_at: '2026-12-28T23:02:41Z'
+  last_scrape_at: '2026-12-30T02:16:27Z'
   licenses:
   - AGPL-3.0-only
   license_url: https://github.com/kettle-dev/kettle-drift/blob/main/LICENSE.md
@@ -6336,14 +6336,14 @@
   - ruby
   - security
   docs_site: https://www.rubydoc.info/gems/oauth2-mcp/0.1.2
-  total_downloads: 1365
+  total_downloads: 1368
   daily_downloads: 9
-  release_downloads: 687
+  release_downloads: 690
   release_date: 2026/07/15
   github_stars: 5
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-28T23:02:45Z'
+  last_scrape_at: '2026-12-30T02:16:30Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/oauth2-mcp/blob/main/LICENSE.md
@@ -6374,14 +6374,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/rubocop-lts-rspec/1.0.5
-  total_downloads: 68258
+  total_downloads: 69022
   daily_downloads: 796
-  release_downloads: 39397
+  release_downloads: 40137
   release_date: 2026/10/22
   github_stars: 6
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-28T23:02:48Z'
+  last_scrape_at: '2026-12-30T02:16:33Z'
   licenses:
   - MIT
   license_url: https://github.com/rubocop-lts/rubocop-lts-rspec/blob/main/LICENSE.md
@@ -6408,14 +6408,14 @@
   tags:
   - ruby
   docs_site: https://www.rubydoc.info/gems/appraisal2-rubocop/1.0.0
-  total_downloads: 61904
+  total_downloads: 62674
   daily_downloads: 882
-  release_downloads: 17924
+  release_downloads: 18654
   release_date: 2026/12/06
   github_stars: 3
   last_commit_on: 2026/12/14
   status: active
-  last_scrape_at: '2026-12-28T23:02:52Z'
+  last_scrape_at: '2026-12-30T02:16:36Z'
   licenses:
   - MIT
   license_url: https://github.com/appraisal-rb/appraisal2-rubocop/blob/main/LICENSE.md
@@ -6443,14 +6443,14 @@
   - kettle
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-family/1.2.11
-  total_downloads: 165085
+  total_downloads: 165920
   daily_downloads: 1411
-  release_downloads: 2255
+  release_downloads: 2988
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/28
   status: active
-  last_scrape_at: '2026-12-28T23:02:56Z'
+  last_scrape_at: '2026-12-30T02:16:39Z'
   licenses:
   - AGPL-3.0-only
   license_url: https://github.com/kettle-dev/kettle-family/blob/main/LICENSE.md
@@ -6479,14 +6479,14 @@
   - ruby
   - test
   docs_site: https://www.rubydoc.info/gems/gem_mine/0.1.2
-  total_downloads: 11804
+  total_downloads: 11814
   daily_downloads: 123
-  release_downloads: 772
+  release_downloads: 778
   release_date: 2026/12/12
   github_stars: 3
   last_commit_on: 2026/12/25
   status: active
-  last_scrape_at: '2026-12-28T23:03:00Z'
+  last_scrape_at: '2026-12-30T02:16:41Z'
   licenses:
   - MIT
   license_url: https://github.com/appraisal-rb/gem_mine/blob/main/LICENSE.md
@@ -6515,14 +6515,14 @@
   - oauth
   - ruby
   docs_site: https://www.rubydoc.info/gems/anonymous_loader/0.1.3
-  total_downloads: 17412466
+  total_downloads: 17475548
   daily_downloads: 106144
-  release_downloads: 237339
+  release_downloads: 254649
   release_date: 2026/12/16
   github_stars: 2
   last_commit_on: 2026/12/20
   status: active
-  last_scrape_at: '2026-12-29T03:44:39Z'
+  last_scrape_at: '2026-12-30T00:36:42Z'
   licenses:
   - MIT
   license_url: https://github.com/ruby-oauth/anonymous_loader/blob/main/LICENSE.md
@@ -6551,14 +6551,14 @@
   - rails
   - ruby
   docs_site: https://www.rubydoc.info/gems/kettle-rb/0.1.7
-  total_downloads: 185789
+  total_downloads: 186630
   daily_downloads: 1803
-  release_downloads: 6322
+  release_downloads: 7123
   release_date: 2026/12/15
   github_stars: 3
   last_commit_on: 2026/12/27
   status: active
-  last_scrape_at: '2026-12-28T23:03:04Z'
+  last_scrape_at: '2026-12-30T02:16:44Z'
   licenses:
   - MIT
   license_url: https://github.com/kettle-dev/kettle-rb/blob/main/LICENSE.md
@@ -8814,8 +8814,8 @@
   - type: GitHub
     url: https://github.com/xberg-io/tree-sitter-language-pack
     owner: xberg-io
-    total_downloads: 14816725
-    release_downloads: 10035
+    total_downloads: 14918145
+    release_downloads: 15404
   tags:
   - parsing
   - python
@@ -8827,12 +8827,12 @@
   licenses:
   - MIT
   license_url: https://github.com/xberg-io/tree-sitter-language-pack/blob/main/LICENSE
-  total_downloads: 94413419
-  daily_downloads: 194844
+  total_downloads: 94586330
+  daily_downloads: 194631
   downloads_basis: lifetime
   release_date: 2026/12/27
-  last_commit_on: 2026/12/28
-  last_scrape_at: '2026-12-29T03:45:02Z'
+  last_commit_on: 2026/12/29
+  last_scrape_at: '2026-12-30T00:37:14Z'
   first_commit_by_person: https://github.com/xberg-io/tree-sitter-language-pack/commit/7f947b49631d086a8812caebaf5e91f69e8987bf
   first_commit_by_person_on: 2026/04/20
   owner: false
