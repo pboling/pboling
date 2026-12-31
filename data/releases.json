@@ -1,34 +1,34 @@
 [
  {
+  "name": "tree_sitter_language_pack",
+  "version": "2.4.0",
+  "date": "2026-12-30",
+  "at": "2026-12-30T21:52:37.419Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.4.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.4.0",
+  "date": "2026-12-30",
+  "at": "2026-12-30T21:52:36.179Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.4.0",
+  "registry": "rubygems"
+ },
+ {
+  "name": "tree_sitter_language_pack",
+  "version": "2.4.0",
+  "date": "2026-12-30",
+  "at": "2026-12-30T21:52:33.566Z",
+  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.4.0",
+  "registry": "rubygems"
+ },
+ {
   "name": "resque",
   "version": "3.3.2",
   "date": "2026-12-27",
   "at": "2026-12-27T15:29:05.436Z",
   "url": "https://rubygems.org/gems/resque/versions/3.3.2",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.3.0",
-  "date": "2026-12-27",
-  "at": "2026-12-27T07:05:59.797Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.3.0",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.3.0",
-  "date": "2026-12-27",
-  "at": "2026-12-27T07:05:58.483Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.3.0",
-  "registry": "rubygems"
- },
- {
-  "name": "tree_sitter_language_pack",
-  "version": "2.3.0",
-  "date": "2026-12-27",
-  "at": "2026-12-27T07:05:56.145Z",
-  "url": "https://rubygems.org/gems/tree_sitter_language_pack/versions/2.3.0",
   "registry": "rubygems"
  },
  {
