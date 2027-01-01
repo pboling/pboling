@@ -1,12 +1,12 @@
 {
  "days": 365,
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "repos": [
   {
    "repo": "resque/resque",
    "name": "resque",
    "owner": "resque",
-   "gain": 56,
+   "gain": 55,
    "gain30": 0,
    "total": 9468
   },
@@ -38,7 +38,7 @@
    "repo": "contriboss/ore-light",
    "name": "ore-light",
    "owner": "contriboss",
-   "gain": 16,
+   "gain": 15,
    "gain30": 0,
    "total": 61
   },
