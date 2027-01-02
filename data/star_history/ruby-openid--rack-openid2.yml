@@ -1,7 +1,7 @@
 ---
 repo: ruby-openid/rack-openid2
-synced_through: '2026-12-31'
-last_full_resync: '2026-12-01'
+synced_through: '2027-01-02'
+last_full_resync: '2027-01-02'
 unaligned_delta: 0
 observed:
   '2026-11-03': 10
@@ -49,6 +49,7 @@ observed:
   '2026-12-28': 10
   '2026-12-29': 10
   '2026-12-31': 10
+  '2027-01-02': 10
 stars:
   '2024-09-05': ['06:47:27']
   '2025-05-31': ['21:39:18']
