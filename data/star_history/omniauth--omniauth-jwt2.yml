@@ -1,7 +1,7 @@
 ---
 repo: omniauth/omniauth-jwt2
-synced_through: '2026-12-31'
-last_full_resync: '2026-12-01'
+synced_through: '2027-01-02'
+last_full_resync: '2027-01-02'
 unaligned_delta: 0
 observed:
   '2026-11-03': 6
@@ -49,6 +49,7 @@ observed:
   '2026-12-28': 6
   '2026-12-29': 6
   '2026-12-31': 6
+  '2027-01-02': 6
 stars:
   '2024-03-07': ['14:43:11']
   '2025-06-27': ['12:08:57', '12:49:59', '13:30:10']

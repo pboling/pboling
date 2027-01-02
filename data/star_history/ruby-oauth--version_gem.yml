@@ -1,6 +1,6 @@
 ---
 repo: ruby-oauth/version_gem
-synced_through: '2027-01-01'
+synced_through: '2027-01-02'
 last_full_resync: '2027-01-01'
 unaligned_delta: 0
 observed:
@@ -58,6 +58,7 @@ observed:
   '2026-12-30': 22
   '2026-12-31': 22
   '2027-01-01': 22
+  '2027-01-02': 22
 stars:
   '2022-07-05': ['10:56:31']
   '2022-07-09': ['02:16:33']

@@ -1,7 +1,7 @@
 ---
 repo: floss-funding/awesome-sponsorships
-synced_through: '2026-12-31'
-last_full_resync: '2026-12-03'
+synced_through: '2027-01-02'
+last_full_resync: '2027-01-02'
 unaligned_delta: 0
 observed:
   '2026-11-03': 7
@@ -50,6 +50,7 @@ observed:
   '2026-12-29': 7
   '2026-12-30': 7
   '2026-12-31': 7
+  '2027-01-02': 7
 stars:
   '2025-09-12': ['01:22:18', '09:14:46']
   '2025-09-20': ['05:54:52', '23:46:23']
